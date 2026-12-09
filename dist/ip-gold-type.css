@@ -1,0 +1,55 @@
+@font-face {
+  font-family:"CFL Gold IP Headings";
+  src:url('/fonts/ip-gold-headings.woff') format('woff');
+  font-display:swap;
+}
+.ip-gold-heading {
+  display:inline-block;
+  max-width:100%;
+  color:#ffe5a5;
+  font-family:"CFL Gold IP Headings",var(--type-body);
+  font-style:normal;
+  font-weight:400;
+  line-height:1.25;
+  letter-spacing:0;
+}
+@supports(background-clip:text) {
+  .ip-gold-heading {
+    background:linear-gradient(160deg,#ffe5a19c,#fff7d066 37%,#fff2ba50 51%,#ffc8589c),url('/art/vi/source-gold-face.webp') center/100% 100%;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    -webkit-text-stroke:.014em #fff0bd9e;
+    text-shadow:none;
+    filter:drop-shadow(.014em .035em #75441b) drop-shadow(0 1px 5px #e7a6435c);
+  }
+}
+.poster-heading h2 .ip-gold-heading {
+  color:#6f4516;
+}
+@supports(background-clip:text) {
+  .poster-heading h2 .ip-gold-heading {
+    background-image:linear-gradient(164deg,#743e2537,#fff6d324 47%,#5025095c),url('/art/vi/source-gold-face.webp');
+    -webkit-text-stroke:.024em #492b16b5;
+    filter:drop-shadow(0 1px #fff8d599);
+  }
+}
+.ip-title-lockup { display:block; }
+.poster-hero h1.ip-title-lockup,.hero h1.ip-title-lockup {
+  margin:0 0 21px;
+  transform:none;
+  width:min(39vw,580px);
+  max-width:100%;
+}
+.ip-title-lockup img {
+  width:100%;
+  height:auto;
+  display:block;
+  filter:drop-shadow(0 3px 10px #020d21ba);
+}
+.hero:has(.ip-title-lockup) .lead {
+  width:fit-content;
+  max-width: min(39ch,100%);
+}
+@media(max-width:760px) {
+  .poster-hero h1.ip-title-lockup,.hero h1.ip-title-lockup { width:min(89%,460px); margin-bottom:16px; }
+}

@@ -1,0 +1,296 @@
+/* Reflective finishes follow the pearl-white and brushed-gold material specimens. */
+.vi-body{
+  --vi-brushed-grain:repeating-linear-gradient(117deg,#fff4 0 .55px,#17395c2c .55px 1.05px,transparent 1.05px 2.5px);
+  --vi-foil-face:linear-gradient(163deg,#fff6cf 5%,#ffdb79 23%,#b57424 43%,#fff2b7 49%,#ffe08a 61%,#d29a40 82%,#ab5d1b 100%);
+}
+.vi-body .top{background:#061b3c}
+.vi-body .top .wordmark span{font-size:clamp(12px,1.3vw,20px);font-weight:700}
+.vi-masthead-cfl{font-size:clamp(28px,3.45vw,53px);font-weight:900;font-style:italic;line-height:.9;letter-spacing:-.09em}
+.vi-body .top .cooperate{background:linear-gradient(#fff0b6,#dca952);color:#102241;border-color:#ffe49d;box-shadow:0 3px 14px #eab64d47;text-shadow:none}
+.vi-page{color:#f5f8ff;background:#051a38}
+.vi-frame{width:var(--layout-width);margin-inline:auto;min-width:0}
+.vi-page [id]{scroll-margin-top:90px}
+.vi-hero,.vi-devices{position:relative;isolation:isolate;background:#041831}
+.vi-hero{display:grid;align-items:center;min-height:clamp(330px,26.3vw,530px)}
+.vi-hero::before,.vi-devices::before{
+  content:"";position:absolute;inset:0;z-index:-1;width:min(100%,2050px);margin-inline:auto;
+}
+.vi-hero::before{background:linear-gradient(90deg,#041731d9,#061a36a6 22%,transparent 53%),url('/art/vi/reference-hero.webp') right center/cover}
+.vi-hero>.vi-frame{padding-block:26px;padding-left:clamp(0px,3vw,44px)}
+.vi-hero h1{
+  margin:0 0 6px;color:#fff;font-size:clamp(2.8rem,5.5vw,6rem);font-weight:700;
+  font-family:var(--type-body);line-height:1.06;letter-spacing:-.045em;text-shadow:0 2px 2px #cadaf184,0 4px 22px #2584ef88;
+  -webkit-text-stroke:.012em currentColor;
+}
+.vi-hero-tag,.vi-lead{margin:8px 0 0;width:fit-content;max-width:100%;background:#051632d6}
+.vi-hero-tag{padding:6px 15px;border-radius:999px;color:#ffe4a6;font-size:clamp(1rem,2.38vw,2.2rem);line-height:1.2;font-weight:700}
+.vi-lead{padding:6px 12px;border-radius:10px;color:#e8f1ff;font-size:clamp(.86rem,1.4vw,1.2rem);line-height:1.62}
+.vi-band{position:relative;isolation:isolate;border-top:1px solid #315783;padding:clamp(14px,1.55vw,26px) 0}
+.vi-band::before{
+  position:absolute;content:"";inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(0deg,transparent 0%,#071f41b5 28%,#051a38d9 88%),url('/art/vi/section-ribbons.webp') center bottom/min(100%,2050px) auto no-repeat;
+}
+.vi-band::after{content:"";position:absolute;inset:-1px 0 auto;height:1px;pointer-events:none;background:linear-gradient(90deg,#28a3eb92,transparent 33%,#ffe1a0af 52%,transparent 70%,#fa617c88)}
+.vi-page h2{margin:0 0 13px;color:#f8fbff;font-size:clamp(1.24rem,2.12vw,2rem);font-weight:700;line-height:1.2;letter-spacing:-.035em}
+.vi-concept{background:#06214a}
+.vi-concept::before,.vi-download-band::before{display:none}
+.vi-concept-grid{display:grid;grid-template-columns:minmax(105px,.58fr) minmax(0,1.15fr) minmax(0,2.14fr);gap:clamp(13px,2vw,30px);align-items:center}
+.vi-concept h2,.vi-symbols h2,.vi-identity h2{width:fit-content;position:relative;align-self:start}
+.vi-concept h2{color:#ffe5ab}
+.vi-concept h2::after,.vi-symbols h2::after,.vi-identity h2::after{
+  content:"";display:block;width:83%;height:2px;margin-top:5px;background:linear-gradient(90deg,#ffda77,transparent);box-shadow:0 0 9px #ffb337a6;
+}
+.vi-concept h3{margin:0;font-size:clamp(1.15rem,2.45vw,2.2rem);color:#ffe6ae;line-height:1.18}
+.vi-concept p,.vi-devices p{margin:6px 0 0;color:#e2ebf8;line-height:1.48;font-size:clamp(.84rem,1.2vw,1rem)}
+.vi-concept ul,.vi-devices ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:0;padding:0;list-style:none}
+.vi-concept li{display:grid;justify-items:center;align-content:center;text-align:center;min-width:0;gap:5px;font-size:clamp(.74rem,1.22vw,1.06rem);font-weight:700}
+.vi-concept li+li{border-left:1px solid #e7b65544}
+.vi-concept li img{width:min(72px,76%);height:auto;display:block}
+.vi-logo-grid{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(14px,2vw,28px);align-items:stretch}
+.vi-logo-grid>div:first-child{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.vi-master{display:grid;place-items:center;min-height:0;padding:4px 10px;background:radial-gradient(ellipse,#071b39ab,transparent 84%);border-radius:14px}
+.vi-master img{display:block;width:100%;height:clamp(180px,17.5vw,258px);object-fit:contain}
+.vi-mark-variants{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;align-content:center}
+.vi-mark-variants figure,.vi-symbol-grid figure,.vi-type-grid figure{margin:0;min-width:0;overflow:hidden;border-radius:13px;border:1px solid #6488b25c;background:#061933ee}
+.vi-mark-variants figure{grid-column:span 3;display:grid;align-content:center}
+.vi-mark-variants figure:nth-child(-n+3){grid-column:span 4}
+.vi-mark-variants img{display:block;width:100%;height:clamp(62px,7.25vw,112px);object-fit:contain;padding:6px}
+.vi-mark-variants figcaption,.vi-symbol-grid figcaption,.vi-type-grid figcaption{padding:4px 5px 7px;font-size:clamp(.72rem,1vw,.93rem);font-weight:700;text-align:center;color:#e9f3ff}
+.vi-symbols .vi-frame{display:grid;grid-template-columns:minmax(140px,.31fr) minmax(0,1.69fr);gap:15px}
+.vi-symbols h2{margin-top:7px}
+.vi-symbol-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1.1vw,14px)}
+.vi-symbol-grid img{display:block;width:100%;height:clamp(75px,8.3vw,130px);object-fit:contain}
+.vi-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.vi-panel{padding:clamp(10px,1.35vw,21px);background:#061b38ce;border:1px solid #45678b68;border-radius:15px}
+.vi-panel h2 small{display:inline-block;color:#e9f3ff;font-size:.58em;margin-left:7px;letter-spacing:0}
+.vi-swatches{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+.vi-swatches button{display:grid;align-content:start;justify-items:center;gap:3px;padding:5px 3px 7px;min-width:0;text-align:center;color:#fff;border:1px solid #7895bc57;border-radius:10px;background:#0b2345}
+.vi-swatches button::before{content:"";display:block;width:100%;height:clamp(27px,3.5vw,58px);border-radius:7px;background:var(--swatch);box-shadow:0 0 0 1px #ebf4ff50,0 4px 12px #020d24a0}
+.vi-swatches button:hover{border-color:#ffe6a7}
+.vi-swatches b,.vi-swatches code,.vi-swatches small{font-size:clamp(.65rem,.87vw,.83rem);line-height:1.32;overflow-wrap:anywhere}
+.vi-swatches small{color:#c1d2ec}
+.vi-panel #copy-status{margin:3px 0 0;min-height:1.25em;color:#ffe0a0;font-size:.8rem}
+.vi-type-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.vi-type-grid img{display:block;width:100%;height:clamp(79px,8.1vw,122px);object-fit:contain;padding:8px}
+.vi-type-grid figcaption{color:#ffe4a1}
+.vi-kv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.3vw,17px)}
+.vi-kv{display:block;position:relative;isolation:isolate;min-height:0;border-radius:14px;overflow:hidden;background:#092549}
+.vi-kv img{display:block;width:100%;height:auto}
+.vi-devices{display:grid;align-items:center;min-height:clamp(255px,27vw,520px);border-block:1px solid #396990}
+.vi-devices::before{background:linear-gradient(90deg,#04172dda,transparent 55%),url('/art/vi/devices.webp') right center/cover}
+.vi-device-caption{padding-block:20px}
+.vi-devices .vi-frame>img{display:none}
+.vi-devices ul{grid-template-columns:repeat(3,max-content);gap:9px;margin-top:13px}
+.vi-devices li{color:#ffe2a1;font-weight:700;font-size:.86rem}
+.vi-downloads .downloads{margin-bottom:0}
+@media(min-width:2051px){.vi-hero::before,.vi-devices::before{mask-image:linear-gradient(90deg,transparent,#000 13%,#000 88%,transparent)}}
+@media(max-width:950px){.vi-concept-grid{grid-template-columns:auto 1fr}.vi-concept ul{grid-column:1/-1}.vi-kv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vi-symbols .vi-frame{grid-template-columns:minmax(0,1fr)}.vi-split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){
+  .vi-hero{align-items:end;min-height:425px}.vi-hero::before{background:linear-gradient(0deg,#061933 4%,#061933aa 39%,transparent 69%),url('/art/vi/reference-hero.webp') 85% top/auto 79% no-repeat}
+  .vi-hero>.vi-frame{padding:13px 0 21px}.vi-hero h1{font-size:clamp(2.35rem,10.4vw,3.85rem)}
+  .vi-logo-grid{grid-template-columns:1fr}.vi-symbol-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.vi-concept-grid{grid-template-columns:1fr;gap:8px}.vi-concept ul{grid-column:auto}
+  .vi-swatches{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .vi-devices{display:block;min-height:auto}.vi-devices::before{display:none}.vi-devices .vi-frame>img{display:block;width:100%;height:auto;margin-bottom:14px}
+}
+
+.vi-hero h1{margin-bottom:9px}
+.vi-kv{border:1px solid #6288b87d;transition:border-color .18s ease,box-shadow .18s ease}
+.vi-kv:hover{border-color:#ffcf78;box-shadow:0 0 17px #e1a34868}
+.vi-kv:focus-visible{outline-offset:3px}
+.vi-kv-dialog{
+  width:min(1140px,calc(100vw - 28px));max-width:none;max-height:92dvh;padding:0;
+  border:1px solid #77a7d5;border-radius:17px;background:#061831;color:#edf7ff;overflow:auto;
+  box-shadow:0 22px 75px #000b,0 0 25px #277bcf65;
+}
+.vi-kv-dialog::backdrop{background:#020914dc;backdrop-filter:blur(5px)}
+.vi-kv-dialog-head,.vi-kv-dialog-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 15px}
+.vi-kv-dialog-head h2{margin:0;font-size:clamp(1.16rem,2vw,1.65rem);color:#ffe4ad}
+.vi-kv-dialog-head button{margin:0}
+.vi-kv-dialog img{display:block;width:100%;height:auto;max-height:70dvh;object-fit:contain;background:#020b1b}
+.vi-kv-dialog-foot{justify-content:flex-end}
+.vi-kv-dialog-foot .outline{min-height:38px}
+@media(prefers-reduced-motion:reduce){.vi-kv{transition:none}}
+.vi-kv-dialog img[hidden]{display:none}
+.vi-kv-status{min-height:31dvh;display:grid;place-items:center;padding:18px;color:#d9e9fe;text-align:center;margin:0}
+.vi-kv-status[hidden]{display:none}
+
+.vi-material{margin:0 0 11px;overflow:hidden;border:1px solid #7197c056;border-radius:10px;background:#071733}
+.vi-material img{display:block;width:100%;height:auto}
+.vi-type-guide-trigger{
+  display:block;width:100%;margin-top:11px;padding:0;overflow:hidden;text-align:left;color:#eaf5ff;
+  border:1px solid #668fc470;border-radius:12px;background:#061b38;
+  box-shadow:0 8px 20px #020c2070,inset 0 1px 0 #c1d4ee25;
+}
+.vi-type-guide-trigger:hover{border-color:#e9c276}
+.vi-guide-preview{
+  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(max-content,.9fr);align-items:center;justify-items:center;min-height:clamp(114px,12.5vw,188px);gap:clamp(9px,2vw,29px);padding:14px clamp(9px,2.2vw,32px);
+  background:linear-gradient(100deg,#06172ed4,#0c234b7d 53%,#091b3838),url('/art/vi/section-ribbons.webp') center 76%/cover;
+}
+.vi-guide-copy{display:grid;align-content:center;justify-items:center;gap:5px;min-width:0;text-align:center}
+.vi-guide-kicker{font-size:.84rem;color:#ffe5b1;font-weight:700;letter-spacing:.06em}
+.vi-guide-wordmark{font-family:var(--type-body);font-size:clamp(1.55rem,3vw,2.8rem);font-weight:700;line-height:1.11;letter-spacing:-.045em}
+.vi-guide-entry-label{
+  display:inline-flex;align-items:center;justify-content:center;min-height:43px;
+  padding:7px clamp(12px,1.8vw,25px);border:1px solid #ffe3a4;border-radius:999px;
+  background:var(--vi-brushed-grain),var(--vi-foil-face);color:#18233a;
+  box-shadow:inset 0 1px 2px #fff8,0 3px 14px #efac4f52;
+  font-size:clamp(.76rem,1.1vw,.97rem);font-weight:700;white-space:nowrap;
+}
+.vi-type-guide-trigger:hover .vi-guide-entry-label{filter:brightness(1.1)}
+.vi-type-guide-trigger:active .vi-guide-entry-label{filter:brightness(.92)}
+@media(max-width:370px){.vi-guide-kicker{font-size:.73rem}.vi-guide-entry-label{padding-inline:8px}}
+.vi-type-guide-dialog{
+  width:min(875px,calc(100vw - 26px));max-width:none;max-height:90dvh;padding:0;overflow:auto;
+  border:1px solid #8ab2e2;border-radius:16px;color:#edf6ff;background:#071a35;
+  box-shadow:0 25px 85px #010b1bc9,0 0 30px #367dca4f;
+}
+.vi-type-guide-dialog::backdrop{background:#020917d9;backdrop-filter:blur(5px)}
+.vi-type-guide-head{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;padding:clamp(14px,3vw,27px);
+  border-bottom:1px solid #7aabd758;
+  background:linear-gradient(105deg,#061831f5,#0c295899),url('/art/vi/section-ribbons.webp') center 72%/cover;
+}
+.vi-type-guide-head h2{font-size:clamp(1.45rem,3.7vw,2.8rem);line-height:1.2}
+.vi-type-guide-head p{margin:0 0 3px;color:#ffe1a4;letter-spacing:.07em;font-size:.82rem}
+.vi-type-guide-head button{margin:0}
+.vi-type-guide-content{padding:clamp(12px,2vw,24px)}
+.vi-guide-family,.vi-guide-note{color:#cfddf0;margin:0;font-size:.91rem;line-height:1.65}
+.vi-type-specimens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 12px}
+.vi-specimen{min-width:0;padding:12px 14px 14px;border:1px solid #587ba37c;border-radius:11px;background:radial-gradient(ellipse at 80% 2%,#17447683,transparent 77%),#071e3b}
+.vi-specimen dt{color:#ffe1a3;font-size:.81rem;font-weight:700}
+.vi-specimen dd{margin:5px 0 0}
+.vi-specimen-text{display:block;max-width:100%;overflow-wrap:anywhere;font-family:var(--type-body);font-weight:700;line-height:1.22}
+.vi-specimen .vi-spec-hero{font-size:clamp(1.75rem,4vw,3.45rem);letter-spacing:-.04em}
+.vi-specimen .vi-spec-section,.vi-specimen .vi-spec-accent{font-size:clamp(1.15rem,2vw,1.7rem)}
+.vi-specimen .vi-spec-body{font-weight:400;color:var(--vi-text-ice);font-size:1rem;line-height:1.62}
+.vi-spec-description,.vi-spec-metrics{display:block;margin-top:5px;font-size:.8rem;line-height:1.45;color:#d0e1f5}
+.vi-spec-metrics{font-variant-numeric:tabular-nums;color:#a6cfff}
+@media(max-width:620px){.vi-type-specimens{grid-template-columns:1fr}}
+.vi-glyph-spec{
+  display:grid;gap:9px;margin:15px 0 10px;padding:clamp(11px,2vw,20px);
+  border:1px solid #deb06481;border-radius:13px;
+  background:linear-gradient(120deg,#041730f2,#0d294aab 52%,#251c40bd),url('/art/vi/section-ribbons.webp') center 77%/cover;
+  box-shadow:inset 0 1px 0 #ffe0a345,0 5px 22px #01091980;
+}
+.vi-glyph-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 11px}
+.vi-glyph-heading h3{margin:0;font-size:clamp(1.2rem,2.6vw,1.85rem);font-weight:700;line-height:1.16}
+.vi-glyph-heading p,.vi-glyph-note{margin:0;color:#d9e6f8;font-size:.83rem;line-height:1.55}
+.vi-glyph-spec img{display:block;width:100%;height:auto;max-height:180px;object-fit:contain}
+.vi-glyph-downloads{display:flex;flex-wrap:wrap;gap:7px}
+.vi-glyph-downloads a{min-height:39px;padding:6px 12px;font-size:.84rem}
+.vi-glyph-downloads .gold{
+  background:var(--vi-brushed-grain),var(--vi-foil-face);color:#18233a;border-color:#fff0ad;text-shadow:none;box-shadow:0 3px 12px #d999453d;
+}
+
+.vi-glyph-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(10px,2vw,22px);align-items:center}
+.vi-glyph-layout img{
+  display:block;width:100%;height:auto;max-height:none;object-fit:contain;border:1px solid #e5b16665;
+  border-radius:10px;box-shadow:0 4px 15px #020b20a3;
+}
+.vi-glyph-layout .vi-glyph-note{margin-top:9px}
+@media(max-width:620px){.vi-glyph-layout{grid-template-columns:1fr}}
+
+/* Reference typography: clear cool-white headings and restrained champagne-gold emphasis. */
+.vi-body {
+  --vi-title-white:#f8fcff;
+  --vi-text-ice:#e6effc;
+  --vi-title-blue-light:#448ee66e;
+  --vi-title-gold:#ffe6aa;
+}
+.vi-hero h1,.vi-spec-hero,.vi-guide-wordmark {
+  font-weight:700;
+  color:var(--vi-title-white);
+  -webkit-text-stroke:.009em #eef8ff;
+  text-shadow:0 1px 1px #122847,0 2px 12px var(--vi-title-blue-light);
+}
+.vi-page h2,.vi-spec-section {
+  color:var(--vi-title-white);
+  text-shadow:0 1px 1px #07172f,0 0 7px #6cabf73b;
+}
+.vi-concept h2,.vi-concept h3,.vi-spec-accent,.vi-hero-tag {
+  color:var(--vi-title-gold);
+  text-shadow:0 1px 1px #714b24,0 0 8px #f2b85d30;
+}
+.vi-lead,.vi-concept p,.vi-devices p,.vi-spec-body { color:var(--vi-text-ice); }
+.vi-body .top nav a[aria-current] {
+  color:var(--vi-title-white);
+  text-shadow:0 0 9px #f9c97972;
+}
+.vi-body .top nav a[aria-current]::after { background:#ffe2a2; }
+
+@font-face{font-family:"VI Gold Han Specimen";src:url('/fonts/vi-display-gold.woff') format('woff');font-display:swap}
+@font-face{font-family:"VI Glacier Specimen";src:url('/fonts/vi-display-blue.woff') format('woff');font-display:swap}
+@font-face{font-family:"VI Crimson Specimen";src:url('/fonts/vi-display-red.woff') format('woff');font-display:swap}
+
+.vi-effect-library{margin:15px 0}
+.vi-effect-library>h3{margin:0 0 9px;color:var(--vi-title-white);font-size:1.16rem}
+.vi-effect-card{
+  --effect-rim:#e5bd737c;--effect-light:#ffe4ac;--effect-glow:#a86a3554;
+  min-width:0;padding:clamp(10px,1.65vw,17px);border:1px solid var(--effect-rim);border-radius:13px;
+  background:radial-gradient(ellipse at 92% 5%,var(--effect-glow),transparent 68%),#071b37;
+}
+.vi-effect-blue{--effect-rim:#5cb6ff82;--effect-light:#a9dfff;--effect-glow:#174e8c9c}
+.vi-effect-red{--effect-rim:#fa829c7d;--effect-light:#ffbfca;--effect-glow:#89234580}
+.vi-effect-card header{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 9px;margin-bottom:9px}
+.vi-effect-card h4{margin:0;font-size:.85rem;color:#e3edf9;font-weight:700}
+.vi-effect-live{color:var(--effect-light);font-size:clamp(1.25rem,2.3vw,2rem);line-height:1.12;text-shadow:0 0 8px var(--effect-glow)}
+.vi-effect-gold .vi-effect-live{font-family:"VI Gold Han Specimen",sans-serif}
+.vi-effect-blue .vi-effect-live{font-family:"VI Glacier Specimen",sans-serif}
+.vi-effect-red .vi-effect-live{font-family:"VI Crimson Specimen",sans-serif}
+.vi-effect-gold-grid,.vi-effect-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.vi-effect-gold-grid{align-items:center}
+.vi-effect-pair{margin-top:10px}
+.vi-effect-card img{display:block;width:100%;height:auto;object-fit:contain;margin:0;max-height:126px;border:1px solid var(--effect-rim);border-radius:8px;background:#030e22}
+.vi-effect-gold-grid>img{max-height:215px}
+.vi-effect-card p{margin:8px 0;color:#d0dff0;font-size:.83rem;line-height:1.55}
+.vi-effect-actions{display:flex;flex-wrap:wrap;gap:6px}
+.vi-effect-actions a{min-height:38px;padding:6px 11px;font-size:.78rem}
+@media(max-width:620px){.vi-effect-gold-grid,.vi-effect-pair{grid-template-columns:1fr}}
+.vi-effect-gold .vi-effect-actions .gold{
+  background:var(--vi-brushed-grain),var(--vi-foil-face);color:#17243a;
+  border-color:#ffdfa0;text-shadow:none;box-shadow:0 3px 12px #d999453d;
+}
+
+.vi-gold-brand-specimen {
+  display:grid;
+  gap:5px;
+  min-width:0;
+  padding:clamp(10px,1.6vw,17px);
+  border:1px solid #d5a45a7a;
+  border-radius:9px;
+  color:#ffe4ad;
+  background:radial-gradient(ellipse at 95% 0%,#2842757a,transparent 66%),linear-gradient(145deg,#040f23,#0a2447);
+  box-shadow:inset 0 1px 0 #ffda8744;
+  font-family:"VI Gold Han Specimen",sans-serif;
+  overflow-wrap:anywhere;
+}
+.vi-gold-brand-name,.vi-gold-brand-line {
+  width:fit-content;
+  max-width:100%;
+  line-height:1.22;
+}
+.vi-gold-brand-name {
+  margin-bottom:3px;
+  font-size:clamp(1.2rem,2.3vw,1.95rem);
+}
+.vi-gold-brand-line { font-size:clamp(.98rem,1.65vw,1.36rem); }
+.vi-gold-brand-roles {
+  display:flex;
+  flex-wrap:wrap;
+  gap:3px 12px;
+  margin-top:6px;
+  padding-top:7px;
+  border-top:1px solid #d3a25c4d;
+  color:#ffe0a5;
+  font-size:clamp(.78rem,.98vw,.9rem);
+}
+@supports(background-clip:text) {
+  .vi-gold-brand-name,.vi-gold-brand-line {
+    background-image:linear-gradient(153deg,#ffdf8f8a,#fff4c65d 50%,#ffc66c85),url('/art/vi/source-gold-face.webp');
+    background-size:100% 100%;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    -webkit-text-stroke:.009em #fff0b68a;
+    filter:drop-shadow(0 .035em #75431a) drop-shadow(0 0 4px #e5a14555);
+  }
+}

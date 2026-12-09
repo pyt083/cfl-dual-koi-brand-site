@@ -1,0 +1,183 @@
+.scenes-main {
+  background: radial-gradient(ellipse at 8% 35%,#0a315e85,transparent 45%),radial-gradient(ellipse at 100% 80%,#4f1b355c,transparent 36%),#04152d;
+}
+.scenes-frame {
+  width: var(--layout-width);
+  margin-inline: auto;
+  min-width: 0;
+}
+.scenes-hero,.scenes-closing {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  background: radial-gradient(ellipse at 73% 60%,#183960,#04142b 68%);
+}
+.scenes-hero { min-height: clamp(440px,39vw,680px); padding-block: 35px 105px; }
+.scenes-hero::before,.scenes-closing::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  max-width: 1930px;
+  margin-inline: auto;
+  background: linear-gradient(90deg,#031329df,#04162c6b 33%,transparent 64%),linear-gradient(0deg,#04152d,transparent 24%),url("/art/scenes/cover.webp") right 54%/cover;
+}
+.scenes-eyebrow {
+  margin: 0 0 12px;
+  color: #ffe7b2;
+  font-size: clamp(.9rem,1.35vw,1.24rem);
+  letter-spacing: .16em;
+  font-weight: 700;
+}
+.scene-heading h2,.scenes-closing h2 {
+  width: fit-content;
+  max-width: 100%;
+  font-family: var(--type-body);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -.045em;
+  color: #ffda86;
+  transform: skewX(-11deg);
+  transform-origin: left bottom;
+}
+.scenes-wordmark {
+  width: clamp(270px,37vw,530px);
+  max-width: 100%;
+  margin: 0;
+}
+.scenes-wordmark img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 5px 15px #020b1a99);
+}
+@media(max-width:600px) {
+  .scenes-wordmark { width: min(82vw,340px); }
+}
+@supports (background-clip: text) {
+  .scene-heading h2,.scenes-closing h2 {
+    background: linear-gradient(174deg,#fff6cf 14%,#ffe4a1 44%,#e8a249 86%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke-color: #fff2bf40;
+    filter: drop-shadow(.015em .025em #a7642b) drop-shadow(.018em .04em #613211) drop-shadow(0 .065em .075em #010a1b);
+  }
+}
+.scenes-banner {
+  width: fit-content;
+  margin: 24px 0 0;
+  padding: 12px 24px;
+  color: #0a1831;
+  background: linear-gradient(130deg,#c67c30,#fff0b1 40%,#e6a149);
+  transform: skew(-7deg) rotate(-2deg);
+  font-size: clamp(1.05rem,1.95vw,1.72rem);
+  font-weight: 700;
+  box-shadow: 0 5px 19px #cc8f4570;
+}
+.scene-navigation {
+  display: grid;
+  position: relative;
+  z-index: 1;
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  margin-top: -53px;
+  margin-bottom: 32px;
+  border: 1px solid #456581;
+  border-radius: 19px;
+  background: linear-gradient(#0b2849,#06162c);
+  box-shadow: 0 12px 34px #010c1c9a,inset 0 1px #8cacc84a;
+  overflow: hidden;
+}
+.scene-navigation a {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 4px;
+  min-height: 112px;
+  padding: 9px 4px 13px;
+  position: relative;
+  color: #ffe6a6;
+  font-weight: 700;
+  font-size: clamp(.78rem,1.45vw,1.12rem);
+  text-align: center;
+}
+.scene-navigation a+a::before { content:"";position:absolute; inset: 19% auto 19% 0; width:1px; background:linear-gradient(transparent,#dcba71a6,transparent); }
+.scene-navigation a img {
+  width: min(90%,84px);
+  height: 63px;
+  object-fit: contain;
+  mix-blend-mode: screen;
+  mask-image: radial-gradient(ellipse closest-side,#000 71%,transparent 100%);
+}
+.scene-navigation a:hover { background:#24476a7a; }
+.scene-navigation a:focus-visible { outline-offset:-4px; }
+.scene-block,.scene-downloads { scroll-margin-top: 93px; padding-block: 24px 30px; }
+.scene-block {
+  position: relative;
+  border-bottom: 1px solid #315273;
+}
+.scene-block::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 2px;
+  background: linear-gradient(90deg,#31adff9a,transparent 33%,transparent 66%,#ff597c8c);
+  pointer-events: none;
+}
+.scene-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 15px;
+}
+.scene-heading > span {
+  color: #ffdd95;
+  font-size: clamp(2.1rem,4.15vw,3.65rem);
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1;
+  text-shadow: 0 2px 14px #f4ad4c58;
+}
+.scene-heading > div { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; }
+.scene-heading h2,.scene-downloads h2 {
+  margin: 0;
+  color: #fff4dd;
+  font-size: clamp(1.45rem,2.45vw,2.15rem);
+  line-height: 1.25;
+}
+.scene-heading p,.scene-downloads p { margin: 0; color: #c4d7ed; line-height: 1.45; }
+.scene-grid { display:grid;grid-template-columns:repeat(4,minmax(0,1fr)); gap: clamp(9px,1.35vw,18px); }
+.scene-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #456482;
+  border-radius: 15px;
+  background: linear-gradient(145deg,#102d4f,#071b35);
+  box-shadow: 0 7px 19px #010c1c70;
+}
+.scene-card img { display:block;width:100%;aspect-ratio:1.62;object-fit:cover; }
+.scene-card div { padding: 11px 14px 15px; }
+.scene-card h3 { margin: 0; color:#ffe4a7; font-size:clamp(.98rem,1.3vw,1.22rem);line-height:1.35; }
+.scene-card p { margin:5px 0 0;color:#cfdef0; font-size:.875rem;line-height:1.52; }
+.scene-downloads p { margin: 9px 0 17px; }
+.scene-downloads .downloads { margin-bottom: 0; }
+.scenes-closing { min-height: 310px; padding: 42px 0; border-top: 1px solid #42699a; }
+.scenes-closing::before { background:linear-gradient(90deg,#031022e0,#03152a54 62%,#040d1f18),url("/art/scenes/cover.webp") right 68%/cover; }
+.scenes-closing h2 { font-size:clamp(2rem,4.5vw,4.4rem); }
+.scenes-closing p { margin:14px 0 20px; color:#e4eeff; }
+@media(min-width:1650px) {
+  .scenes-hero::before,.scenes-closing::before { mask-image:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent); }
+}
+@media(max-width:850px) {
+  .scene-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:600px) {
+  .scenes-hero { align-items:end; min-height: 550px; padding-bottom: 74px; }
+  .scenes-hero::before { background:linear-gradient(0deg,#05182d 4%,#06172dc9 36%,transparent 69%),url("/art/scenes/cover.webp") 82% top / auto 78% no-repeat; }
+  .scene-navigation { margin-top: -36px; margin-bottom: 12px; }
+  .scene-navigation a { min-height: 80px; }
+  .scene-navigation a img { height: 38px; }
+  .scene-heading p { font-size: .85rem; }
+  .scene-card div { padding: 9px; }
+  .scene-card p { font-size: .79rem; }
+}

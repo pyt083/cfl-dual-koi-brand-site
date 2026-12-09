@@ -1,0 +1,111 @@
+.top #menu { gap:clamp(9px,1.5vw,25px); }
+.top #menu a {
+  z-index:0;
+  min-height:44px;
+  text-align:center;
+  color:#e5effb;
+}
+.top #menu .cfl-nav-label {
+  display:inline-block;
+  font-weight:700;
+  font-style:italic;
+  letter-spacing:.018em;
+  line-height:1.2;
+  color:#e6f0fc;
+  text-shadow:0 1px 2px #020b21,0 0 8px #5099e633;
+}
+.top #menu a[aria-current] .cfl-nav-label,.top #menu a:hover .cfl-nav-label {
+  color:#ffdfa0;
+  text-shadow:0 1px 2px #542c13,0 0 12px #e9a44791;
+}
+.top #menu a[aria-current]::before {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:12% -12px 8%;
+  background:radial-gradient(ellipse at 50% 94%,#efaa4752,transparent 71%);
+  pointer-events:none;
+}
+.top #menu a[aria-current]::after {
+  inset-inline:-2px;
+  background:linear-gradient(90deg,transparent,#ffe1a0 32%,#ffbe55 65%,transparent);
+  box-shadow:0 0 10px #ffbe5f78;
+}
+.ip-profile-page .hero .eyebrow {
+  display:inline-flex;
+  align-items:center;
+  margin:0 0 13px;
+  padding:5px 12px;
+  border:1px solid #e4be777a;
+  border-radius:999px;
+  background:linear-gradient(155deg,#2b3d53b7,#061a37d4);
+  box-shadow:inset 0 1px 0 #ffdf9938;
+  color:#ffe4ab;
+}
+.ip-profile-page .subnav {
+  gap:clamp(8px,2.2vw,30px);
+  border-bottom:1px solid #4a72a25e;
+  background:linear-gradient(120deg,#071b38,#0c2a4c 47%,#111c38);
+}
+.ip-profile-page .subnav a {
+  display:grid;place-items:center;min-height:42px;padding:5px clamp(8px,1.25vw,16px);
+  border:1px solid #6d9cc24d;border-radius:999px;background:#071e39b8;
+}
+.ip-profile-page .subnav a:hover { border-color:#ffd48b; }
+.ip-profile-page .section-head h2 .ip-gold-heading {
+  letter-spacing:.01em;
+  filter:drop-shadow(0 2px #63401f) drop-shadow(0 0 8px #ffcc6f74);
+}
+.ip-profile-page .section-head::after {
+  width:clamp(95px,12vw,170px);
+  height:2px;
+  background:linear-gradient(90deg,#fff0bd,#ffbd57 36%,#4aaefa88 78%,transparent);
+  box-shadow:0 0 13px #fdbb6882;
+}
+@media(max-width:1023px) {
+  .top #menu { column-gap:18px;row-gap:3px; }
+  .top #menu a[aria-current]::before { inset-inline:-7px; }
+}
+@media(max-width:620px) {
+  .ip-profile-page .subnav { justify-content:center; }
+
+}
+
+.ip-profile-page .hero .ip-role-lockup {
+  width:min(38.5vw,575px);
+  max-width:100%;
+  margin:0 0 16px;
+}
+.ip-role-image {
+  display:block;
+  width:100%;
+  height:auto;
+  filter:drop-shadow(0 4px 12px #020b1c99);
+}
+.ip-section-lettering {
+  display:block;
+  height:clamp(27px,3vw,46px);
+  max-width:100%;
+  width:auto;
+  object-fit:contain;
+  object-position:left center;
+  filter:drop-shadow(0 2px 7px #dda86736);
+}
+@media(max-width:760px) {
+  .ip-profile-page .hero .ip-role-lockup { width:min(96%,455px); }
+}
+.ip-profile-page .hero .ip-role-lockup{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1.05fr);
+  align-items:center;
+  gap:clamp(3px,.75vw,12px);
+}
+.ip-role-join{
+  font-family:var(--type-display);
+  font-style:italic;
+  font-weight:700;
+  color:#ffe3a0;
+  font-size:clamp(1.35rem,3.05vw,2.9rem);
+  line-height:1;
+  text-shadow:0 1px #7c451b,0 0 8px #ffbd6c8a;
+}
