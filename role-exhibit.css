@@ -1,0 +1,43 @@
+.role-exhibit {
+  margin-block:14px; padding:clamp(9px,2vw,20px); border:1px solid #c8ad8768; border-radius:12px;
+  background:radial-gradient(ellipse at 86% 10%,#4063a76c,transparent 88%),#0a2546;
+  color:#fcf4e4;
+}
+.brand-dialog.red .role-exhibit { background:radial-gradient(ellipse at 86% 10%,#a4444a80,transparent 88%),#291530; }
+.role-exhibit h3 { color:#ffe4a7; margin-block:0 8px; font-size:clamp(16px,2vw,25px); }
+.role-exhibit h3:not(:first-child) { margin-top:16px; }
+.role-exhibit figure { margin:0; }
+.role-exhibit figure img { display:block; width:100%; height:auto; border-radius:8px; }
+.role-exhibit > figure figcaption { text-align:center; margin-top:5px; color:#d3e0fa; }
+.role-exhibit-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+.role-exhibit-grid figure {
+  padding:6px; border:1px solid #8eb1d25c; border-radius:8px; background:#061830;
+  text-align:center; font-size:clamp(10px,1.3vw,15px);
+}
+.role-exhibit-grid figure img { height:clamp(46px,9vw,108px); object-fit:contain; margin-bottom:3px; }
+@media(max-width:480px) { .role-exhibit-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+.brand-dialog .role-specification { margin:0 0 14px; border-color:#7193b5; }
+.brand-dialog .role-specification table { min-width:0; table-layout:fixed; }
+.role-specification caption {
+  padding:.45em .7em; text-align:left; font-weight:700; color:#fff1db;
+  background:#123354; border-bottom:1px solid #567c9c;
+}
+.brand-dialog.red .role-specification caption { background:#762b3f; }
+.role-specification th:first-child,.role-specification td:first-child { width:24%; }
+.role-specification th,.role-specification td { overflow-wrap:anywhere; }
+
+.role-turns {
+  display:grid; align-content:start; gap:9px; min-width:0;
+  padding:8px; border:1px solid #81a7d084; border-radius:11px; background:#0b2448;
+}
+.brand-dialog.red .role-turns { background:#32182e; border-color:#be758184; }
+.role-turns figure { display:flex; flex-direction:column; min-width:0; margin:0; border-radius:6px; overflow:hidden; }
+.role-turns figcaption { order:-1; padding:5px 7px; color:#fff0cf; font-size:clamp(11px,1.1vw,15px); line-height:1.28; }
+.role-turns figcaption strong { display:block; }
+.role-turns figcaption small { display:block; font-weight:400; color:#acd6fa; }
+.brand-dialog.red .role-turns figcaption small { color:#fac1c4; }
+.role-turns figure img { width:100%; display:block; height:auto; }
+@media(max-width:480px) {
+  .brand-dialog .role-specification td,.brand-dialog .role-specification th { padding:.38em .44em; }
+}

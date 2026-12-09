@@ -1,0 +1,73 @@
+/* The homepage's two hero actions define the shared action treatments. */
+:where(.red-button, .glass-button, .gold, .outline, .brand-resource, .profile-action, .menu-toggle, .downloads a, dialog button[aria-label="关闭预览"], .brand-close) {
+  --action-top: #1a4777;
+  --action-base: #071d41;
+  --action-edge: #9bd6ff;
+  --action-glow: #438ad357;
+}
+:is(.red-button, .gold, .mascot-card.sai .profile-action) {
+  --action-top: #e15c6e;
+  --action-base: #971237;
+  --action-edge: #ffb8b0;
+  --action-glow: #d92b665e;
+}
+:is(.red-button, .glass-button, .gold, .outline, .brand-resource, .profile-action, .menu-toggle, .downloads a, dialog button[aria-label="关闭预览"], .brand-close) {
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 8px clamp(14px,1.65vw,25px);
+  min-height: 44px;
+  max-width: 100%;
+  border: 1px solid var(--action-edge);
+  border-radius: 999px;
+  background:
+    radial-gradient(ellipse at 50% 0%, #ffffff29, transparent 75%),
+    linear-gradient(180deg, var(--action-top), var(--action-base) 90%);
+  color: #fff;
+  box-shadow: inset 0 1px 5px #e7f6ff37, 0 4px 13px var(--action-glow);
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-shadow: 0 1px 2px #08122b70;
+  transition: filter .17s ease, box-shadow .17s ease;
+}
+:is(.red-button, .glass-button, .gold, .outline, .brand-resource, .profile-action, .downloads a) { display: inline-flex; }
+:is(.red-button, .glass-button, .gold, .outline, .brand-resource, .menu-toggle, .downloads a, dialog button[aria-label="关闭预览"], .brand-close):hover,
+.mascot-card a:hover .profile-action {
+  filter: brightness(1.16);
+  box-shadow: inset 0 1px 6px #e7f6ff50, 0 5px 16px var(--action-glow);
+}
+:is(.red-button, .glass-button, .gold, .outline, .brand-resource, .menu-toggle, .downloads a, dialog button[aria-label="关闭预览"], .brand-close):active,
+.mascot-card a:active .profile-action {
+  filter: brightness(.92);
+  box-shadow: inset 0 2px 6px #06112d66;
+}
+:is(.red-button,.glass-button,.gold,.outline,.brand-resource,.menu-toggle,.downloads a,.brand-close):focus-visible {
+  outline: 2px solid #ffeac2;
+  outline-offset: 3px;
+}
+.ip-home .cooperate { background-color: var(--action-base); }
+.poster-story .brand-resource { margin-top: 15px; }
+.profile-action {
+  justify-self: start;
+  font-size: .875rem;
+  padding-inline: clamp(9px,1.4vw,19px);
+  white-space: nowrap;
+}
+.menu-toggle { padding-inline: 11px; }
+.brand-close {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  width: 46px;
+  height: 46px;
+}
+dialog button[aria-label="关闭预览"] { padding-inline: 15px; }
+.downloads a { text-wrap: balance; }
+
+@media (max-width: 620px) {
+  .top .cooperate { padding-inline: 8px; font-size: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.red-button,.glass-button,.gold,.outline,.brand-resource,.profile-action,.menu-toggle,.downloads a,.brand-close) { transition: none; }
+}

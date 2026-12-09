@@ -1,0 +1,259 @@
+.ip-intro-body { --masthead-height:clamp(50px,4.7vw,68px); background:#020b1d; }
+.ip-intro-top.top { background:#05142df5; border-bottom-color:#3899dc48; }
+.ip-intro-top .top-inner { width:min(1420px,94%); }
+.ip-intro-top .wordmark { gap:8px; }
+.ip-intro-top .wordmark img { width:clamp(35px,5.65vw,80px); height:auto; }
+.ip-intro-top .wordmark span { font-size:clamp(9px,1.06vw,15px); }
+.ip-intro-top .wordmark small { font-size:clamp(6px,.62vw,9px); margin:2px 0 0; }
+.ip-intro-top #menu a { padding-block:0; }
+.ip-intro-top #menu a[aria-current] .cfl-nav-label {
+  padding:.3em .82em .38em; color:#fff4df; -webkit-text-fill-color:currentColor;
+  border:1px solid #d88742; border-radius:999px; background:linear-gradient(#74462f,#452636);
+  box-shadow:0 0 14px #f1a7486c,inset 0 0 8px #ef9a5c60;
+}
+.ip-intro-top #menu a[aria-current]::after { display:none; }
+.ip-intro-top .ip-download {
+  display:inline-flex; align-items:center; justify-content:center; padding:.22em .93em .31em;
+  white-space:nowrap; border-radius:999px; color:#fff9e2;
+  background:linear-gradient(#ffda8f,#b9621f 49%,#cf823a 74%,#ffc66a);
+  border:1px solid #ffe9a6; box-shadow:inset 0 0 9px #ffe7a8,0 0 10px #f2ae4a;
+  font-size:clamp(11px,1.2vw,18px); font-weight:700;
+}
+.ip-intro-body :is(a,summary,button):focus-visible { outline:2px solid #ffe9b2; outline-offset:3px; }
+.ip-board { width:min(100%,1510px); margin-inline:auto; container-type:inline-size; background:#04152d; color:#fff3dc; }
+.ip-board :is(h1,h2,h3,p,ul) { margin:0; }
+.ip-board img { display:block; max-width:100%; }
+.ip-board section[id] { scroll-margin-top:calc(var(--masthead-height) + 5px); }
+.ip-intro-hero {
+  min-height:21.5cqw; position:relative; display:grid; align-items:center;
+  isolation:isolate; background:#041935;
+}
+.ip-hero-image { position:absolute; inset:0; z-index:-1; background-repeat:no-repeat; background-size:auto 132%; background-position:right 44%; }
+.ip-hero-image[hidden] { display:none; }
+.ip-hero-image.first { background-image:url('/cfl-dual-koi-brand-site/art/ip-intro-poster/stadium.webp'); }
+.ip-hero-image.second { background-image:url('/cfl-dual-koi-brand-site/art/ip-intro-poster/alternate.webp'); }
+.ip-intro-copy {
+  width:36%; margin:1.1cqw 0 1.25cqw 5.3cqw; padding:1.14cqw 1.2cqw 1cqw;
+  border-radius:1.65cqw; border:1px solid #3ca9e96c; text-align:center;
+  background:linear-gradient(145deg,#071a3ae8,#04122bc7 73%,#09243e87);
+  box-shadow:inset 0 1px 9px #235a8763;
+}
+.ip-brand-line {
+  display:flex; justify-content:center; align-items:center; gap:.54em;
+  color:#ffffff; font-weight:700; font-style:italic; font-size:clamp(14px,2.2cqw,33px); line-height:1.1;
+}
+.ip-brand-line img { width:5.1cqw; height:2.3cqw; object-fit:contain; }
+.ip-intro-copy h1 img { width:100%; height:6.1cqw; object-fit:contain; filter:drop-shadow(0 0 8px #fb993391); }
+.ip-intro-quote { color:#ffdb8d; font-size:clamp(11px,1.76cqw,25px); font-weight:700; line-height:1.3; text-shadow:0 2px 4px #020b1c; }
+.ip-intro-facts { color:#f4ecdf; margin-top:.8cqw !important; font-size:clamp(9px,1.04cqw,16px); }
+.ip-intro-facts span { color:#ffcf6b; }
+.ip-carousel {
+  position:absolute; right:2%; bottom:.8cqw; z-index:1; display:flex; align-items:center; gap:.5em;
+  padding:2px 5px; border-radius:999px; border:1px solid #bf874f93;
+  color:#ffdda5; background:#071329d9; font-size:clamp(10px,1.25cqw,17px); font-weight:700;
+}
+.ip-carousel button {
+  display:grid; place-items:center; width:clamp(23px,2.6cqw,34px); aspect-ratio:1; padding:0;
+  color:#fff0bd; background:#133155; border:1px solid #8b734e; border-radius:50%; font-size:1.45em;
+  line-height:1; cursor:pointer;
+}
+.ip-carousel button:hover { background:#75502f; }
+
+.ip-section-title {
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:.56em;
+  color:#ffedbb; font-size:clamp(16px,1.83cqw,27px); font-style:italic; line-height:1.17;
+  text-shadow:0 0 10px #f2a95462,0 2px 4px #050d24; margin-bottom:.72cqw !important;
+}
+.ip-section-title::before { content:"/"; color:#f9b44f; font-family:serif; text-shadow:0 0 9px #f8a65a; }
+.ip-section-title small { color:#ffda89; font-size:.59em; font-weight:400; font-style:normal; }
+.ip-position {
+  display:grid; align-items:center; min-height:20.5cqw;
+  background:linear-gradient(90deg,#02102deb,transparent 70%),url('/cfl-dual-koi-brand-site/art/ip-intro-poster/gate.webp') right 57% / auto 125% no-repeat;
+  border-block:1px solid #3ca2e46a;
+}
+.ip-position > div { width:51%; padding:1.1cqw 1.9cqw 1.2cqw 4.7cqw; }
+.ip-position h3 { font-size:clamp(14px,1.85cqw,28px); line-height:1.2; margin-bottom:.55cqw; color:#fff; }
+.ip-position > div > p { color:#f0f1f8; font-size:clamp(9px,1.08cqw,17px); line-height:1.32; }
+.ip-values {
+  display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); list-style:none;
+  gap:0; padding:0; margin-top:1cqw !important;
+}
+.ip-values li {
+  display:grid; justify-items:center; align-content:start; padding:0 .42cqw;
+  text-align:center; border-right:1px solid #ba8f594c; line-height:1.19;
+}
+.ip-values li:last-child { border:0; }
+.ip-values img { width:4.5cqw; height:4.5cqw; object-fit:contain; }
+.ip-values b { color:#ffedb9; font-size:clamp(10px,1.25cqw,19px); }
+.ip-values small { color:#f4f0e8; font-size:clamp(8px,1.0cqw,16px); }
+
+.ip-paired {
+  display:grid; grid-template-columns:minmax(0,1.84fr) minmax(0,1fr); gap:2.1cqw;
+  padding:1.18cqw 2.35cqw 0;
+  background:linear-gradient(167deg,#05214655,#04142d 48%,#190f2580);
+}
+.ip-cast { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55cqw; }
+.ip-profile {
+  --edge:#2397ee; --base:#042349; --light:#1164aa;
+  position:relative; display:grid; align-items:center; min-height:19.5cqw;
+  padding:1.1cqw 48% .65cqw .58cqw;
+  border:1px solid var(--edge); border-radius:1.5cqw;
+  background:radial-gradient(ellipse at 65% 70%,var(--light),transparent 76%),var(--base);
+  box-shadow:inset 0 0 18px var(--light); text-align:center;
+}
+.ip-profile.red {
+  --edge:#cd3b4f; --base:#350e25; --light:#a32c2a;
+  padding:1.1cqw .58cqw .65cqw 49%;
+}
+.ip-profile > img {
+  position:absolute; width:61%; height:115%; object-fit:contain; object-position:center bottom;
+  bottom:0; right:-2.1%; filter:drop-shadow(0 0 11px var(--light));
+}
+.ip-profile.red > img { right:auto; left:-2%; }
+.ip-profile > div { position:relative; z-index:1; }
+.ip-profile h3 img { width:100%; height:2.65cqw; object-fit:contain; }
+.ip-profile p { font-size:clamp(9px,1.03cqw,16px); line-height:1.29; }
+.ip-profile strong { display:block; margin:.35cqw 0; font-size:clamp(11px,1.71cqw,25px); color:#fff6df; }
+.ip-role-number {
+  width:fit-content; margin:.1cqw auto .2cqw !important;
+  padding:.12em .63em; border-radius:999px; color:#fbecd1;
+  background:linear-gradient(104deg,#b48b55b2,var(--light)); font-weight:700;
+}
+.ip-role-number span { color:white; }
+.ip-traits { display:flex; gap:.19cqw; justify-content:center; margin:.2cqw 0 .55cqw !important; }
+.ip-traits span { border-radius:999px; padding:.12em .45em; color:#fff1d2; background:#8a562caa; white-space:nowrap; }
+.ip-profile.red .ip-traits span { background:#b62d30c7; }
+
+.ip-turns { display:grid; gap:.45cqw; }
+.ip-turn-panel {
+  display:grid; gap:.26cqw; width:100%; cursor:pointer; text-align:left;
+  padding:.45cqw .5cqw .24cqw; border:1px solid #4d688492; border-radius:1.3cqw;
+  color:#fdf4e5; background:linear-gradient(120deg,#09284e,#07172b 75%,#381b2b);
+  font-family:inherit;
+}
+.ip-turn-panel strong { font-size:clamp(10px,1.05cqw,16px); }
+.ip-turn-panel strong span { font-weight:400; }
+.ip-turn-panel img { width:100%; height:7.1cqw; object-fit:contain; }
+.ip-turn-panel:hover,.ip-gallery-item:hover,.ip-scene:hover { border-color:#ffdd9c; }
+.ip-detail-sections { padding-top:1.05cqw; }
+.ip-kit { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.68cqw; }
+.ip-kit-group {
+  padding:.35cqw .65cqw .72cqw; border:1px solid #248cde88; border-radius:1.4cqw;
+  background:radial-gradient(ellipse at 48% 14%,#09598786,#051d3b 79%); text-align:center;
+}
+.ip-kit-group.red { border-color:#d344468e; background:radial-gradient(ellipse at 56% 15%,#95342a99,#300e25 78%); }
+.ip-kit-group h3 {
+  display:inline-block; margin-bottom:.43cqw; padding:.09em 1.05em .19em;
+  border-radius:999px; color:#fff5df; background:linear-gradient(#1687d0,#0a468b);
+  font-size:clamp(10px,1.19cqw,18px); line-height:1.2;
+}
+.ip-kit-group.red h3 { background:linear-gradient(#e8423e,#8b1325); }
+.ip-kit-group > div,.ip-eggs { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.42cqw; }
+.ip-gallery-item {
+  display:grid; align-content:start; justify-items:center; gap:.3cqw; min-width:0;
+  padding:0; border:1px solid transparent; border-radius:.58cqw;
+  background:none; color:#feeed4; text-align:center; cursor:pointer; font:inherit;
+}
+.ip-gallery-item img { width:100%; object-fit:contain; }
+.ip-gallery-item span { font-size:clamp(8px,.97cqw,15px); line-height:1.18; }
+.ip-kit .ip-gallery-item img { width:5.1cqw; height:5.65cqw; }
+.ip-eggs .ip-gallery-item img { width:100%; height:3.6cqw; object-fit:cover; border-radius:.58cqw; }
+.ip-eggs .ip-gallery-item { gap:.08cqw; }
+.ip-emoji-section { padding:1cqw 2.35cqw 1.65cqw; }
+.ip-emoji-rows { display:grid; gap:.43cqw; }
+.ip-emoji-row {
+  display:grid; align-items:center; grid-template-columns:10.5% minmax(0,1fr); gap:.4cqw;
+  padding:.42cqw; border:1px solid #e6b664b5; border-radius:1.31cqw;
+  background:linear-gradient(115deg,#103150,#04132b 75%,#2a1e29);
+  box-shadow:inset 0 0 10px #eeb66934;
+}
+.ip-emoji-row h3 {
+  display:grid; justify-items:center; gap:.14em; padding:.38em .2em; border-radius:.85cqw;
+  color:#fff3d9; background:linear-gradient(115deg,#d39a53,#553928 57%,#202c3f);
+  font-size:clamp(10px,1.12cqw,17px); line-height:1.2; text-align:center;
+}
+.ip-emoji-row h3 small { font-size:.78em; color:#fff2d7; }
+.ip-emoji-list { display:grid; grid-template-columns:repeat(var(--count),minmax(0,1fr)); gap:.1cqw; }
+.ip-emoji-list .ip-gallery-item img { height:4.35cqw; }
+.ip-emoji-list .ip-gallery-item span { font-size:clamp(8px,.9cqw,14px); }
+.ip-scene-section {
+  padding:1.15cqw 2.35cqw 3.5cqw; border-block:1px solid #2e79a9a8;
+  background:linear-gradient(180deg,#041127,#061e3c);
+}
+.ip-scenes { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:.85cqw; margin-top:1.35cqw; }
+.ip-scene {
+  display:grid; gap:.32cqw; min-width:0; padding:0 0 .52cqw; overflow:hidden;
+  color:#ffe3a8; border:1px solid #3c749754; background:#04172e; border-radius:1.15cqw;
+  text-align:center; font:700 clamp(9px,1.25cqw,19px)/1.3 var(--type-body); cursor:pointer;
+}
+.ip-scene img { width:100%; height:10.3cqw; object-fit:cover; }
+.ip-plan { padding:10px 4%; background:#06172f; color:#e7edf5; }
+.ip-plan summary { color:#ffe0a2; cursor:pointer; }
+.ip-plan .copy { width:100%; overflow-wrap:anywhere; }
+.ip-proposal-footer {
+  display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:.55em 1.2em;
+  padding:17px 3%; color:#fff2db; background:#030d21; text-align:center; font-size:clamp(10px,1.18vw,17px);
+}
+.ip-proposal-footer img { width:clamp(34px,5vw,76px); height:auto; }
+.ip-proposal-footer span + span { border-left:1px solid #9f855f87; padding-inline-start:1em; }
+.ip-asset-dialog {
+  width:min(980px,calc(100% - 24px)); max-height:87dvh; padding:clamp(12px,2vw,24px);
+  border:1px solid #dca85d; border-radius:15px; color:#fff0d4; background:#07182e;
+}
+.ip-asset-dialog::backdrop { background:#000a1cde; }
+.ip-asset-dialog header { display:flex; align-items:center; gap:10px; justify-content:space-between; margin-bottom:12px; }
+.ip-asset-dialog header h2 { font-size:clamp(17px,2.25vw,31px); }
+.ip-asset-dialog header button { white-space:nowrap; padding:.4em .8em; color:#ffe0a3; background:#163354; border:1px solid #9e8058; border-radius:999px; cursor:pointer; }
+.ip-asset-dialog img { display:block; width:100%; height:auto; max-height:70dvh; object-fit:contain; }
+.ip-asset-dialog img:not([src]) { display:none; }
+
+@media(max-width:1023px) {
+  .ip-intro-top #menu a { padding-block:7px; }
+}
+@media(max-width:680px) {
+  .ip-intro-top .top-inner { width:calc(100% - 20px); }
+  .ip-intro-top .wordmark { gap:5px; }
+  .ip-intro-hero { min-height:84cqw; align-items:end; }
+  .ip-hero-image { background-size:auto 78%; background-position:80% top; }
+  .ip-intro-copy { width:80%; margin:0 auto 32px; padding:8px; border-radius:9px; background:#061932e4; }
+  .ip-brand-line img { width:31px; height:15px; }
+  .ip-intro-copy h1 img { height:12cqw; }
+  .ip-intro-facts { margin-top:4px !important; }
+  .ip-carousel { bottom:3px; right:3%; }
+  .ip-section-title { margin-bottom:8px !important; }
+  .ip-position {
+    align-items:end; min-height:75cqw;
+    background:linear-gradient(0deg,#04152d 29%,#04152df5 44%,transparent 78%),url('/cfl-dual-koi-brand-site/art/ip-intro-poster/gate.webp') 77% top / auto 79% no-repeat;
+  }
+  .ip-position > div { width:100%; padding:10px 11px; }
+  .ip-position h3 { margin-bottom:5px; }
+  .ip-values { margin-top:7px !important; }
+  .ip-values img { width:29px; height:29px; }
+  .ip-paired { grid-template-columns:1fr; padding:11px 10px 0; gap:13px; }
+  .ip-profile { min-height:36cqw; padding-left:3px; border-radius:9px; }
+  .ip-profile.red { padding-right:2px; }
+  .ip-profile h3 img { height:4.3cqw; }
+  .ip-profile strong { margin:3px 0; }
+  .ip-profile > img { height:104%; }
+  .ip-profile p { font-size:9px; }
+  .ip-traits { margin-bottom:4px !important; }
+  .ip-turns { gap:5px; }
+  .ip-turn-panel { padding:4px; border-radius:8px; }
+  .ip-turn-panel img { height:auto; }
+  .ip-kit .ip-gallery-item img { width:100%; height:8.5cqw; }
+  .ip-kit-group { padding:5px 3px 6px; border-radius:7px; }
+  .ip-kit-group h3 { margin-bottom:3px; }
+  .ip-eggs .ip-gallery-item img { height:11cqw; border-radius:5px; }
+  .ip-eggs { gap:4px; }
+  .ip-emoji-section { padding:11px 10px; }
+  .ip-emoji-row { grid-template-columns:62px minmax(0,1fr); border-radius:8px; gap:3px; }
+  .ip-emoji-rows { gap:4px; }
+  .ip-emoji-list { display:grid; grid-template-columns:repeat(var(--count),44px); overflow-x:auto; padding:2px 2px 5px; }
+  .ip-emoji-list .ip-gallery-item img { height:34px; }
+  .ip-emoji-list .ip-gallery-item span { white-space:nowrap; }
+  .ip-scene-section { padding:11px 10px 16px; }
+  .ip-scenes { grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px; }
+  .ip-scene { border-radius:6px; padding-bottom:4px; }
+  .ip-scene img { height:19cqw; }
+}
+@media(prefers-reduced-motion:reduce) { .ip-board { scroll-behavior:auto; } }

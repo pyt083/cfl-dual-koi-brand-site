@@ -1,0 +1,15 @@
+Glacier Title SC Black Italic
+PostScript 名 GlacierTitleSC-BlackItalic
+
+原始字体 Noto Sans CJK SC Black
+© 2014–2021 Adobe. Noto is a trademark of Google Inc.
+上游 https://github.com/notofonts/noto-cjk
+本衍生字体使用新的字体名称，按随附 SIL Open Font License 1.1 分发与使用。
+
+「小」与「联」的轮廓依据聊天参考图手工描摹。两个「联」共用一个字形。
+优先字符中的其余字形由原字体派生，统一调整斜度、基线和字面。
+非优先汉字及符号使用同一 OTF 内经过调整的 Noto 字形。
+保留上游 OpenType 字距与替换表，数字 1、4、0、8、7 采用各自的字宽。
+覆盖来自实际 OTF 的 Unicode cmap，共 44,810 个映射，其中 29,868 个 CJK 统一汉字。
+优先字符 242 个，含空格。其余罕用字符请在使用前查实际字符覆盖表。
+刷新工具遇到超出 OTF 码表的字符会显示字符与 Unicode 值并停止。

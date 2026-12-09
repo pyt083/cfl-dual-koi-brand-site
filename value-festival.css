@@ -1,0 +1,441 @@
+.vf-body { background:#020b1c; }
+/* The masthead picks up the stadium lighting without covering the poster composition. */
+.vf-top.ref-site-nav {
+  isolation: isolate;
+  background: linear-gradient(180deg,#071326d4,#07152d83);
+  border-bottom-color: #b0cdf329;
+  backdrop-filter: blur(8px);
+}
+.ref-site-nav::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: min(100%,1550px);
+  margin-inline: auto;
+  z-index: -1;
+  opacity: .32;
+  background: url('/cfl-dual-koi-brand-site/art/home-poster/hero.webp') center top / 100% auto no-repeat;
+  transform: scaleY(-1);
+  pointer-events: none;
+}
+.ref-site-nav .wordmark { color: #f0f6ff; }
+.ref-site-nav .menu-toggle { border-radius: 999px; }
+@media(max-width:1023px) {
+  .vf-top.ref-site-nav nav {
+    background: #07152cee;
+    border-bottom: 1px solid #b0cdf33d;
+    box-shadow: 0 10px 20px #0008;
+  }
+}
+@media(max-width:680px) {
+  .ref-site-nav::before { display: none; }
+}
+.vf-footer .wordmark { gap:8px; }
+.vf-footer .wordmark img { width:clamp(38px,5.7vw,76px); height:auto; }
+.vf-footer .wordmark span { font-size:clamp(9px,1.13vw,16px); line-height:1.18; }
+.vf-footer .wordmark small { margin-top:2px; font-size:clamp(6px,.65vw,9px); }
+.vf-body :is(a,button,summary):focus-visible { outline:2px solid #ffe2a2; outline-offset:3px; }
+.vf-button {
+  display:inline-flex; align-items:center; justify-content:center; gap:.45em;
+  width:fit-content; min-height:27px; padding:.27em 1.04em .35em;
+  border:1px solid #ffe5a6; border-radius:999px; color:#132139;
+  background:linear-gradient(#fff0bc 4%,#ffd487 48%,#dc9b47 95%);
+  box-shadow:inset 0 1px 5px #fff9d88f,0 3px 8px #010a1a77; font:700 clamp(11px,1.04vw,16px)/1.22 var(--type-body);
+  text-align:center; white-space:nowrap; cursor:pointer;
+}
+.vf-button:hover { filter:brightness(1.13); }
+
+.vf-page { container-type:inline-size; width:min(100%,1740px); margin-inline:auto; color:#f7f0e2; background:#06142a; }
+.vf-page :is(h1,h2,h3,p,ul) { margin:0; }
+.vf-page img { display:block; max-width:100%; }
+.vf-page [id],.vf-footer { scroll-margin-top:calc(var(--masthead-height) + 7px); }
+.vf-inner { width:min(88%,1250px); margin-inline:auto; }
+.vf-wide { width:97%; margin-inline:auto; }
+.vf-feature { isolation:isolate; position:relative; overflow:hidden; background:#06142a; }
+.vf-feature .value-track { display:flex; transform:translateX(calc(-100% * var(--feature,0))); transition:transform .65s cubic-bezier(.2,.65,.26,1); }
+.vf-frame {
+  flex:0 0 100%; min-width:0; min-height:clamp(255px,30.5cqw,545px);
+  display:grid; align-items:end; justify-items:center; padding:2cqw 4% 3.55cqw;
+  background:linear-gradient(0deg,#031229c9 1%,#071b3540 35%,transparent 65%),var(--vf-hero) center 53% / cover;
+}
+.vf-first { --vf-hero:url('/cfl-dual-koi-brand-site/art/value-clean/hero.webp'); }
+.vf-second { --vf-hero:url('/cfl-dual-koi-brand-site/art/value-clean/alternate.webp'); }
+.vf-hero-copy { display:grid; justify-items:center; gap:.54cqw; text-align:center; }
+.vf-hero-copy :is(h1,h2) img { height:clamp(52px,8.6cqw,140px); width:min(63cqw,900px); object-fit:contain; filter:drop-shadow(0 4px 10px #020b1a); }
+.vf-hero-copy p {
+  padding:.22em .85em .26em; border:1px solid #ab88476b; border-radius:8px;
+  background:#06152ab2; color:#fff1d1; font-size:clamp(12px,1.46cqw,23px); font-weight:700;
+}
+.vf-index { position:absolute; left:2.45%; top:1.1cqw; width:clamp(112px,12.1cqw,208px); z-index:1; }
+.vf-index nav {
+  display:grid; gap:.48cqw; padding:.65cqw 0; overflow:hidden; border:1px solid #4196cb8b;
+  border-radius:8px; background:linear-gradient(150deg,#052343e8,#04132ddc); box-shadow:0 9px 24px #0209189e;
+}
+.vf-index a { display:flex; align-items:center; gap:.65em; padding:.53em .62em; color:#f9ecd6; font-size:clamp(10px,1.05cqw,16px); font-weight:700; }
+.vf-index img { width:clamp(12px,1.5cqw,24px); height:clamp(12px,1.5cqw,24px); object-fit:contain; flex:none; }
+.vf-index a[aria-current] { background:linear-gradient(#ffeeaf,#e7ad58); color:#111a2a; }
+.vf-index a[aria-current] img { filter:brightness(.28); }
+.vf-index a:hover { box-shadow:inset 0 0 0 1px #ffd082b6; }
+.vf-controls {
+  position:absolute; bottom:1.35cqw; right:2.1%; display:flex; align-items:center; gap:4px;
+  padding:3px; border:1px solid #ddb26b70; border-radius:999px; background:#07172ee8; z-index:1;
+}
+.vf-controls button {
+  display:grid; place-items:center; width:clamp(23px,2.25cqw,35px); aspect-ratio:1; padding:0;
+  color:#ffe6b0; background:#183454; border:1px solid #d0a26366; border-radius:50%; cursor:pointer;
+  font:700 clamp(12px,1.45cqw,21px)/1 var(--type-body);
+}
+.vf-controls button:hover { background:#8b5d2c; }
+.vf-controls output { color:#ffe6b0; padding:0 .25em; font-size:clamp(10px,1cqw,15px); }
+.vf-layer {
+  position:relative; z-index:1; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.9cqw;
+  margin-block:-.95cqw .85cqw;
+}
+.vf-layer .vf-tile { display:flex; align-items:center; justify-content:center; gap:.7em; text-align:left; }
+.vf-layer .vf-tile img {
+  width:clamp(26px,4.3cqw,68px); height:clamp(26px,4.3cqw,68px);
+  border:2px solid #efc77f; border-radius:50%; padding:.36em;
+  box-shadow:inset 0 0 7px #e4a7656e; flex:none; margin:0;
+}
+.vf-layer h2 { font-size:clamp(11px,1.28cqw,21px); }
+.vf-layer p { font-size:clamp(9px,.96cqw,16px); }
+
+.vf-world {
+  border-top:1px solid #3975ae7e; padding-block:1cqw 1.3cqw;
+  background:linear-gradient(90deg,#04152a29,transparent 25% 75%,#08132312),
+    url('/cfl-dual-koi-brand-site/art/value-clean/world.webp') center top / 100% 100% no-repeat,#04152e;
+}
+.vf-world > section + section { margin-top:clamp(11px,1.35cqw,22px); }
+.vf-heading {
+  display:flex; align-items:center; justify-content:center; gap:.48em;
+  color:#ffe199; text-align:center; font-size:clamp(14px,1.88cqw,30px); line-height:1.2;
+  text-shadow:0 2px 6px #020916; margin-bottom:clamp(7px,.72cqw,11px) !important;
+}
+.vf-heading::before,.vf-heading::after {
+  content:""; align-self:center; height:.45em; flex:0 1 min(9cqw,130px);
+  background:url('/cfl-dual-koi-brand-site/art/value-clean/divider.webp') center / 100% auto no-repeat;
+}
+.vf-subheading { margin:-.35cqw 0 1.35cqw !important; text-align:center; color:#c5d5ea; font-size:clamp(11px,1.15cqw,18px); }
+.vf-lineup { width:min(73%,1130px); }
+.vf-role-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.15cqw; }
+.vf-role {
+  --vf-edge:#60d6ff; --vf-flash:#0083e28c; --vf-rim:#113d61;
+  display:grid; align-items:center; justify-items:end;
+  position:relative; min-width:0; min-height:clamp(135px,17.5cqw,295px);
+  padding:.83cqw 1.15cqw .83cqw 46%; border:1px solid var(--vf-edge);
+  border-radius:clamp(8px,1.4cqw,20px); text-align:center;
+  background:radial-gradient(ellipse at 24% 64%,var(--vf-flash),transparent 70%),linear-gradient(140deg,var(--vf-rim),#06172e);
+  box-shadow:inset 0 0 19px var(--vf-flash),0 0 15px var(--vf-flash);
+  color:#fff4dc;
+}
+.vf-role.red {
+  --vf-edge:#ff7278; --vf-flash:#df243879; --vf-rim:#53182a;
+  padding:.83cqw 46% .83cqw 1.15cqw; justify-items:start;
+}
+.vf-role > img {
+  position:absolute; left:3%; bottom:4%; height:109%; width:48%;
+  object-fit:contain; object-position:center bottom; filter:drop-shadow(0 0 8px var(--vf-flash)); pointer-events:none;
+}
+.vf-role.red > img { left:auto; right:3%; }
+.vf-role > div { position:relative; width:100%; }
+.vf-role h3 { font-size:clamp(12px,1.5cqw,24px); line-height:1.18; color:#fff5de; }
+.vf-role h3 small { font-size:.79em; }
+.vf-role p { color:#e6edf9; font-size:clamp(10px,1.07cqw,18px); margin:.44em 0; }
+.vf-tags { display:flex; justify-content:center; flex-wrap:wrap; gap:.28em; }
+.vf-tags > span { padding:.12em .32em; border-radius:999px; border:1px solid var(--vf-edge); background:#06142c9c; font-size:.78em; }
+.vf-grid { display:grid; gap:clamp(5px,.7cqw,11px); }
+.vf-four { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.vf-five { grid-template-columns:repeat(5,minmax(0,1fr)); }
+.vf-six { grid-template-columns:repeat(6,minmax(0,1fr)); }
+.vf-tile {
+  min-width:0; display:grid; justify-items:center; align-content:center; gap:.24em; align-items:center;
+  padding:clamp(6px,.75cqw,13px); border:1px solid #358dc78e; border-radius:clamp(6px,.96cqw,14px);
+  background:radial-gradient(ellipse at 52% 6%,#14456bbb,transparent 72%),linear-gradient(130deg,#0a2748ed,#06162aeb);
+  color:#fff2d8; text-align:center; box-shadow:inset 0 1px #8ed1ff23;
+  font-family:inherit;
+}
+.vf-tile:is(button,a) { cursor:pointer; }
+.vf-tile:is(button,a):hover { border-color:#ffe09b; background:radial-gradient(ellipse at 52% 6%,#1f649eba,transparent 72%),#0a2748; }
+.vf-tile img { width:clamp(23px,3.8cqw,63px); height:clamp(23px,3.8cqw,63px); object-fit:contain; margin-bottom:.12em; filter:drop-shadow(0 0 5px #eeb76160); }
+.vf-tile :is(h3,strong) { font-size:clamp(11px,1.26cqw,20px); line-height:1.19; }
+.vf-tile p,.vf-tile small { color:#e4ebf7; font-size:clamp(10px,1.04cqw,16px); line-height:1.26; }
+.vf-tile .vf-button { margin-top:.2em; }
+.vf-choice .vf-role { min-height:clamp(75px,8.8cqw,149px); cursor:pointer; font-family:inherit; }
+.vf-choice .vf-role:hover { filter:brightness(1.14); }
+.vf-choice .vf-role img { height:119%; bottom:0; }
+.vf-choice .vf-role > span { display:grid; position:relative; justify-items:center; width:100%; }
+.vf-choice strong { font-size:clamp(18px,2.55cqw,42px); line-height:1.14; }
+.vf-choice small { color:#eadfdf; font-size:clamp(9px,.95cqw,15px); }
+.vf-editorial { width:min(72%,1040px); }
+#membership .vf-tile img { width:clamp(20px,3.25cqw,53px); height:clamp(20px,3.25cqw,53px); }
+
+.vf-strategy { padding-block:.85cqw 1.85cqw; }
+.vf-plan { margin-top:.55cqw; color:#ffe1a3; }
+.vf-plan summary { cursor:pointer; text-align:center; font-size:clamp(10px,1.02cqw,15px); }
+.vf-plan[open] summary { margin-bottom:.8em; }
+.vf-plan .visual-plan-module { margin-block:12px; }
+.vf-plan .plan-module-heading { min-height:auto; background:linear-gradient(140deg,#15385b,#281b37); }
+.vf-plan .plan-module-heading h3 { color:#ffe1a3; }
+.vf-plan .plan-module-body { color:#f2ebdf; }
+
+.vf-closing {
+  display:grid; align-content:center; justify-items:center; gap:.32em; text-align:center;
+  min-height:clamp(206px,24.6cqw,425px); margin-top:1cqw; padding:1.35cqw 4%;
+  background:linear-gradient(0deg,#06162942,#07152975 48%,#07152916),url('/cfl-dual-koi-brand-site/art/value-clean/closing.webp') center 47% / cover;
+}
+.vf-closing h2 img { width:min(57cqw,810px); height:clamp(53px,6cqw,95px); object-fit:contain; }
+.vf-closing > img { width:min(62cqw,880px); height:clamp(47px,7.1cqw,116px); object-fit:contain; }
+.vf-closing img { filter:drop-shadow(0 3px 6px #03081c); }
+.vf-closing p { color:#fff2de; font-size:clamp(11px,1.27cqw,21px); text-shadow:0 2px 6px #020919; }
+.vf-closing > a { color:#ffe39c; font-size:clamp(12px,1.46cqw,24px); font-weight:700; }
+.vf-closing > a:hover { color:#fff5c5; text-decoration:underline; }
+
+.vf-footer {
+  width:min(100%,1740px); margin-inline:auto; padding:clamp(12px,1.8vw,27px) 4%;
+  display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.7em 1.2em;
+  background:#041226; border-top:1px solid #4781b852; color:#d8e3f2; font-size:clamp(10px,1.08vw,16px);
+}
+.vf-footer nav { display:flex; flex-wrap:wrap; align-items:center; gap:.45em 1em; }
+.vf-footer p { margin:0; }
+
+@media(max-width:690px) {
+  .vf-inner { width:93%; }
+  .vf-frame {
+    min-height:clamp(235px,62cqw,342px); padding-bottom:39px;
+    background-position:center 52%;
+  }
+  .vf-hero-copy :is(h1,h2) img { width:min(89cqw,510px); height:clamp(54px,13.7cqw,98px); }
+  .vf-index { display:none; }
+  .vf-controls { bottom:5px; right:4%; }
+  .vf-layer { margin-top:0; padding-block:5px; gap:4px; }
+  .vf-layer .vf-tile { gap:.25em; }
+  .vf-layer .vf-tile img { width:25px; height:25px; padding:3px; border-width:1px; }
+  .vf-layer p { line-height:1.2; font-size:9px; }
+  .vf-world { padding-block:9px 14px; background-size:auto 100%; }
+  .vf-lineup { width:93%; }
+  .vf-role-grid { gap:6px; }
+  .vf-role { padding:.4em .35em .48em 38%; }
+  .vf-role.red { padding:.4em 38% .48em .35em; }
+  .vf-role > img { width:44%; left:-2%; bottom:0; }
+  .vf-role.red > img { right:-2%; }
+  .vf-tags { display:none; }
+  .vf-four { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .vf-five { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .vf-six { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .vf-strategy { padding:8px; }
+  .vf-footer { justify-content:center; text-align:center; }
+  .vf-footer nav { justify-content:center; }
+}
+@media(prefers-reduced-motion:reduce) { .vf-feature .value-track { transition:none; } }
+
+/* Lettering and electric-blue accents follow the campaign poster. */
+.vf-feature .vf-frame { min-height:clamp(252px,30.5cqw,540px); padding-bottom:3.5cqw; }
+.vf-hero-copy { gap:.18em; }
+.vf-hero-copy h1 img { height:clamp(54px,11.2cqw,180px); width:min(64cqw,900px); }
+.vf-hero-copy > img { height:clamp(16px,3.2cqw,53px); width:auto; }
+.vf-sideline,.vf-flag-note,.vf-closing-side {
+  position:absolute; color:#fff1ce; font:700 italic clamp(10px,1.9cqw,27px)/.98 var(--type-display);
+  text-shadow:0 0 13px #180b13,0 2px 2px #020916; pointer-events:none;
+}
+.vf-sideline { right:1.4%; bottom:23%; rotate:-11deg; text-align:center; }
+.vf-layer { width:94%; margin-block:-.45cqw .85cqw; }
+.vf-layer .vf-tile { justify-content:start; padding-inline:1.6cqw; }
+.vf-layer .vf-tile img { padding:0; border:0; border-radius:0; box-shadow:none; }
+.vf-layer .vf-tile:nth-child(n+2) {
+  background:radial-gradient(ellipse at 100% 100%,#ad314b7a,transparent 55%),#0c3158;
+}
+.vf-inner { width:min(94%,1510px); }
+.vf-world {
+  position:relative; background-image:linear-gradient(90deg,#02173138,transparent 21% 77%,#11102426),url('/cfl-dual-koi-brand-site/art/value-clean/world.webp');
+}
+.vf-world > section { position:relative; }
+.vf-heading { background:linear-gradient(90deg,transparent,#03172ac8 28% 78%,transparent); }
+.vf-heading::before,.vf-heading::after { background-size:100% 100%; }
+.vf-flag-note { top:17cqw; }
+.vf-flag-note.left { left:1.2%; rotate:-13deg; }
+.vf-flag-note.right { right:1.2%; rotate:-11deg; }
+.vf-lineup .vf-role-grid { width:79%; margin-inline:auto; gap:3cqw; }
+.vf-lineup .vf-role { min-height:clamp(125px,16cqw,245px); padding-left:37%; }
+.vf-lineup .vf-role.red { padding-left:1.15cqw; padding-right:37%; }
+.vf-lineup .vf-role > img { left:-27%; width:63%; height:148%; max-width:none; bottom:-18%; z-index:1; }
+.vf-lineup .vf-role.red > img { left:auto; right:-27%; }
+.vf-role:focus-within,.vf-role:hover { border-color:#ffe2a9; }
+.vf-tile {
+  background:repeating-linear-gradient(130deg,#53a9e711 0 1px,transparent 1px 7px),
+    radial-gradient(ellipse at 5% 100%,#0c69a6b0,transparent 67%),#082c55;
+  box-shadow:inset 0 0 12px #098cf449,inset 0 1px #8ecaff39;
+}
+.vf-four > .vf-tile:nth-child(n+3) {
+  background:repeating-linear-gradient(130deg,#53a9e711 0 1px,transparent 1px 7px),
+    radial-gradient(ellipse at 100% 100%,#c7354966,transparent 62%),#08294e;
+}
+.vf-three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.vf-choice .vf-role > div { position:static; display:grid; justify-items:center; }
+.vf-choice .vf-role-hit { display:grid; gap:.18em; }
+.vf-role-hit::after { content:""; position:absolute; inset:0; z-index:1; }
+.vf-choice .vf-role > div > button { position:relative; z-index:2; margin-top:.31em; }
+.vf-choice .vf-role > img { height:128%; }
+.vf-choice .vf-role.red { padding: .83cqw 1.15cqw .83cqw 46%; justify-items:end; }
+.vf-choice .vf-role.red img { left:3%; right:auto; }
+.vf-closing { position:relative; min-height:clamp(225px,28cqw,450px); margin-top:0; }
+.vf-closing h2 img { width:min(55cqw,760px); height:clamp(83px,14cqw,213px); }
+.vf-closing > a {
+  padding:.15em 1em .22em; color:#15202b; background:linear-gradient(105deg,#c9832e,#ffdf8d 30% 70%,#d4943d);
+  border-radius:15px 4px 15px 4px; box-shadow:0 0 15px #ffb65468;
+}
+.vf-closing > a:hover { color:#101727; filter:brightness(1.1); }
+.vf-closing-side { bottom:16%; text-align:left; }
+.vf-closing-side.left { left:3%; rotate:-8deg; }
+.vf-closing-side.right { right:3%; rotate:-7deg; }
+
+@media(max-width:690px) {
+  .vf-feature .vf-frame {
+    min-height:clamp(249px,65cqw,395px); padding-bottom:39px;
+    background-image:linear-gradient(0deg,#06162d 4%,#06162de6 22%,#06162d00 62%),var(--vf-hero);
+    background-size:cover,auto 43cqw;
+    background-position:center,center top;
+    background-repeat:no-repeat;
+  }
+  .vf-closing {
+    background-image:linear-gradient(0deg,#061529 5%,#06152975 37%,transparent 75%),url('/cfl-dual-koi-brand-site/art/value-clean/closing.webp');
+    background-size:cover,auto 46cqw;
+    background-position:center,center top;
+    background-repeat:no-repeat;
+  }
+  .vf-hero-copy h1 img { width:90cqw; height:clamp(56px,17cqw,100px); }
+  .vf-hero-copy > img { height:clamp(16px,5cqw,27px); }
+  .vf-sideline,.vf-flag-note,.vf-closing-side { display:none; }
+  .vf-lineup .vf-role-grid { width:100%; gap:6px; }
+  .vf-lineup .vf-role > img { width:47%; left:-4%; height:109%; bottom:0; }
+  .vf-lineup .vf-role.red > img { left:auto; right:-4%; }
+  .vf-choice .vf-role.red { padding:.4em .35em .48em 38%; }
+  .vf-choice .vf-role.red img { left:-2%; }
+  .vf-layer .vf-tile { padding-inline:4px; }
+  .vf-layer .vf-tile img { width:20px; height:22px; }
+  .vf-closing h2 img { width:80cqw; height:clamp(78px,20cqw,140px); }
+}
+
+.val-dialog {
+  width:min(540px,calc(100% - 25px)); max-height:85dvh; padding:22px;
+  color:#fff1d4; background:#071a35; border:1px solid #e5b960; border-radius:14px;
+}
+.val-dialog::backdrop { background:#000a1bda; }
+.val-dialog header { display:flex; gap:8px; justify-content:space-between; align-items:center; margin-bottom:14px; }
+.val-dialog header button { color:#ffe2a5; background:#162c4c; border:1px solid #987750; border-radius:999px; padding:.4em .8em; cursor:pointer; }
+.val-dialog input,.val-dialog select {
+  width:100%; padding:.55em; margin-top:4px;
+  color:#fff7df; background:#041429; border:1px solid #7191b5; border-radius:6px; font:inherit;
+}
+.val-dialog form:not([method]) { display:grid; gap:10px; }
+.val-dialog .val-gold-pill { width:fit-content; font-size:16px; cursor:pointer; }
+.val-dialog p { color:#ffdf9c; margin:.6em 0 0; }
+.val-dialog ul { list-style:none; padding:0; }
+.val-dialog ul a { display:block; padding:.3em .5em; border-radius:5px; }
+.val-dialog ul a:hover { background:#173c65; }
+
+/* Stadium poster composition */
+.vf-feature .vf-frame {
+  position:relative; isolation:isolate;
+  min-height:clamp(292px,31.9cqw,554px);
+  padding-bottom:2.12cqw;
+  background-image:linear-gradient(0deg,#031224f0 1%,transparent 23%),var(--vf-hero);
+  background-position:center,center 41%;
+}
+.vf-hero-mascot {
+  position:absolute; z-index:-1; bottom:0;
+  width:30%; height:99%; object-fit:contain; object-position:center bottom;
+  pointer-events:none;
+}
+.vf-hero-mascot.blue { left:9.5%; }
+.vf-hero-mascot.red { right:8%; }
+.vf-second .vf-hero-mascot { width:26%; }
+.vf-second .vf-hero-mascot.blue { left:12%; }
+.vf-second .vf-hero-mascot.red { right:8.7%; }
+.vf-hero-copy { position:relative; width:56%; gap:.24cqw; }
+.vf-hero-copy :is(h1,h2) img {
+  display:block; width:min(100%,844px); height:auto; margin-inline:auto;
+  filter:drop-shadow(0 3px 5px #030c1a);
+}
+.vf-hero-copy > img { width:45%; height:auto; margin-top:.33cqw; }
+.vf-first .vf-hero-copy { width:40%; }
+.vf-second .vf-hero-copy { width:46%; }
+.vf-index { top:2.7cqw; left:2.5%; }
+.vf-index nav { gap:.28cqw; padding:.35cqw 0; background:linear-gradient(150deg,#092b4ded,#051328e9); }
+.vf-sideline { bottom:11%; right:1.95%; width:10.5%; height:auto; }
+.vf-layer { width:min(94%,1510px); margin-block:-.15cqw 0; padding-bottom:.65cqw; }
+.vf-layer .vf-tile { min-height:7.4cqw; padding:.55cqw 1.45cqw; }
+.vf-world { padding-top:1.05cqw; background-size:100% 100%,100% 100%; }
+.vf-world > section + section { margin-top:clamp(11px,1.53cqw,25px); }
+.vf-heading { font-size:clamp(15px,2.34cqw,36px); gap:.62em; background:none; }
+.vf-heading::before,.vf-heading::after { flex-basis:min(10cqw,160px); height:.52em; background-size:100% 100%; }
+.vf-heading::after { transform:scaleX(-1); }
+.vf-flag-note { top:24cqw; width:14.5%; height:auto; z-index:1; }
+.vf-flag-note.left { left:.8%; }
+.vf-flag-note.right { right:1.1%; }
+.vf-lineup .vf-role-grid { width:80%; gap:3.85cqw; margin-top:1.3cqw; }
+.vf-lineup .vf-role { min-height:17.9cqw; }
+.vf-lineup .vf-role > img { height:141%; bottom:-26%; left:-29%; width:69%; z-index:0; }
+.vf-lineup .vf-role.red > img { left:auto; right:-29%; }
+.vf-role > div { z-index:1; }
+.vf-role h3 { font-size:clamp(13px,2.18cqw,34px); }
+.vf-role h3 small { white-space:nowrap; }
+.vf-role p { font-size:clamp(10px,1.18cqw,18px); }
+#pillars { padding-top:2cqw; }
+.vf-grid { gap:clamp(5px,1.02cqw,14px); }
+.vf-tile {
+  background:repeating-linear-gradient(139deg,#48b8fa15 0 1px,transparent 1px 6px),
+    radial-gradient(ellipse at 90% 95%,#0c72c59e,transparent 75%),#082846;
+  border-color:#40baffbf;
+  box-shadow:inset 0 0 10px #068efb78,inset 0 1px #8ed1ff57,0 3px 7px #0209159c;
+}
+.vf-tile h3,.vf-tile strong { color:#fff8e7; }
+#pillars .vf-tile { min-height:16.4cqw; }
+.vf-strategy .vf-tile { min-height:13.4cqw; }
+.vf-grid :is(a,button).vf-tile { min-height:9.5cqw; }
+.vf-choice .vf-role { min-height:14.1cqw; }
+.vf-choice .vf-role > img { height:126%; bottom:0; left:0; width:51%; }
+.vf-choice .vf-role.red > img { left:0; right:auto; }
+.vf-choice .vf-role > div { position:static; z-index:auto; }
+.vf-choice .vf-role > div > button { z-index:2; }
+.vf-closing {
+  min-height:clamp(277px,38.2cqw,642px);
+  padding-top:10cqw;
+  background-image:linear-gradient(0deg,#00122521,transparent 75%),url('/cfl-dual-koi-brand-site/art/value-clean/closing.webp');
+  background-position:center,center 51%;
+}
+.vf-closing h2 img { width:min(40cqw,645px); height:auto; }
+.vf-closing > a {
+  padding:.65em 2.1em .75em; background:url('/cfl-dual-koi-brand-site/art/value-clean/cta-brush.webp') center / 100% 100% no-repeat;
+  border-radius:0; box-shadow:none; color:#27160c; text-shadow:none;
+}
+.vf-closing > a:hover { color:#19100b; filter:brightness(1.13); }
+.vf-closing-side.right { width:14%; height:auto; rotate:0deg; right:3%; bottom:22%; }
+.vf-footer { min-height:7.5vw; }
+
+@media (max-width:690px) {
+  .vf-feature .vf-frame {
+    min-height:clamp(252px,70cqw,430px); padding-bottom:39px;
+    background-size:cover,cover;
+    background-position:center,center;
+  }
+  .vf-hero-mascot,.vf-second .vf-hero-mascot { width:42%; height:72%; top:1%; bottom:auto; object-position:center top; }
+  .vf-hero-mascot.blue,.vf-second .vf-hero-mascot.blue { left:0; }
+  .vf-hero-mascot.red,.vf-second .vf-hero-mascot.red { right:0; }
+  .vf-first .vf-hero-copy,.vf-second .vf-hero-copy { width:min(87%,500px); }
+  .vf-hero-copy :is(h1,h2) img { width:100%; height:auto; }
+  .vf-hero-copy > img { width:52%; height:auto; }
+  .vf-page :is(.vf-sideline,.vf-flag-note,.vf-closing-side) { display:none; }
+  .vf-layer { margin-top:0; padding-block:5px; }
+  .vf-layer .vf-tile { padding:5px 4px; }
+  .vf-lineup .vf-role-grid { width:100%; gap:7px; margin-top:8px; }
+  .vf-lineup .vf-role { min-height:130px; }
+  .vf-lineup .vf-role > img { width:47%; height:108%; left:-4%; bottom:0; }
+  .vf-lineup .vf-role.red > img { left:auto; right:-4%; }
+  .vf-choice .vf-role { min-height:96px; }
+  .vf-choice .vf-role > img { width:42%; height:108%; left:-3%; }
+  .vf-choice .vf-role.red > img { left:-3%; }
+  .vf-world { background-size:cover,auto 100%; }
+  .vf-closing { padding-top:9cqw; background-size:cover,cover; min-height:clamp(222px,66cqw,370px); }
+  .vf-closing h2 img { width:67cqw; height:auto; }
+  .vf-footer { min-height:0; }
+}

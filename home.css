@@ -1,0 +1,298 @@
+.ip-home{color:#eef5ff;background:#06172e url('/cfl-dual-koi-brand-site/art/home-atmosphere.webp') center top/100% auto repeat-y}.poster-width{width:min(1370px,calc(100% - 9%));margin-inline:auto}.ip-home .top{background:#041631f2;border-bottom-color:#41608e}.ip-home .cooperate,.red-button{color:white;background:linear-gradient(#ef4860,#bc123b 54%,#880d32);border:1px solid #ffb5a3;border-radius:999px;box-shadow:inset 0 1px 5px #ffd6a475,0 4px 16px #d9266266}.red-button,.glass-button{display:inline-flex;min-height:45px;align-items:center;justify-content:center;padding:9px 24px;font-weight:800}.glass-button{color:#fff;border-radius:999px;border:1px solid #9edaff;background:linear-gradient(#123d79cc,#08234bd9);box-shadow:inset 0 1px 8px #67bbff60}.red-button:hover,.glass-button:hover{filter:brightness(1.16)}.poster-hero{display:grid;align-items:center;min-height:clamp(510px,43vw,720px);background:linear-gradient(90deg,#030e24b5 3%,#03133348 38%,transparent 62%),linear-gradient(0deg,#0627519a,transparent 28%),url('/cfl-dual-koi-brand-site/art/home-hero.webp') center 51%/cover;position:relative;padding-block:34px 84px}.poster-kicker{font-size:clamp(18px,2.45vw,37px);font-weight:950;font-style:italic;margin:0 0 12px;text-shadow:0 4px 12px #000}.poster-hero h1{font-family:"Noto Serif CJK SC","Songti SC",SimSun,serif;font-weight:950;font-style:italic;font-size:clamp(39px,6.15vw,104px);line-height:1.13;letter-spacing:-.095em;margin:0 0 17px;color:#fff5db;text-shadow:0 2px #ffca83,0 5px #9b481b,0 8px 16px #030e22;transform:rotate(-3deg);transform-origin:left center;width:fit-content}.poster-hero h1 em{font-family:Georgia,serif;font-size:.67em;color:#ffe29b;margin-inline:.1em}.gold-ribbon{display:inline-block;transform:skew(-18deg) rotate(-3deg);background:linear-gradient(120deg,#a7611c,#ffe29c 22%,#fff6c9 57%,#f8ba59);border:1px solid #ffeabb;box-shadow:0 5px 20px #f7a83f62;color:#131c2c;padding:4px 22px;margin:0 0 14px;font-size:clamp(21px,3vw,41px);font-weight:950}.gold-ribbon span{display:block;transform:skew(18deg)}.poster-lead{font-weight:850;font-size:clamp(17px,2vw,25px);margin:5px 0}.poster-summary{font-size:15px;line-height:1.65;max-width:412px;color:#d9eaff;margin:8px 0 18px}.poster-actions{display:flex;gap:12px;flex-wrap:wrap}.quicknav{position:relative;z-index:2;margin-top:-48px}.quicknav nav{display:grid;grid-template-columns:repeat(4,1fr);padding:14px 11px;border:1px solid #9bd0ff;border-radius:21px;background:radial-gradient(ellipse at 4% 100%,#307ccb90,transparent 66%),linear-gradient(165deg,#1a549cdd,#062956f5 63%,#133a79e5);box-shadow:inset 0 1px 11px #afd6ff67,0 10px 42px #018dff47;backdrop-filter:blur(12px)}.quicknav a{display:flex;gap:12px;align-items:center;justify-content:center;padding:9px 10px;border-right:1px solid #aeddff43}.quicknav a:last-child{border:0}.quicknav a:hover{background:#8bbafb25;border-radius:10px}.quicknav a>span{font-size:42px;color:#ffe29a;line-height:1;text-shadow:0 0 17px #f2aa4c74}.quicknav strong,.quicknav small{display:block}.quicknav strong{font-size:clamp(14px,1.55vw,22px)}.quicknav small{color:#d8eaff;font-size:13px;margin-top:3px}.poster-story{margin-top:-42px;padding:79px 0 45px;background:linear-gradient(90deg,#062650f0,#07295674 50%,transparent 76%),url('/cfl-dual-koi-brand-site/art/home-story.webp') center 44%/cover;border-bottom:1px solid #a5d8ff;scroll-margin-top:78px}.poster-story h2,.poster-campaign h2{margin:0;font-weight:950;font-style:italic;font-size:clamp(33px,5.1vw,68px);line-height:1.04}.poster-story h3{font-size:clamp(20px,2.3vw,32px);color:#ffe198;margin:7px 0}.poster-story p{max-width:460px;line-height:1.65;margin:10px 0}.poster-story>div>strong{display:block;font-size:22px;color:#ffe7a4}.ice-surface{color:#10254c;background:radial-gradient(ellipse at 102% 12%,#aecbfa80,transparent 56%),radial-gradient(ellipse at 0% 24%,#f9fdff,transparent 64%),linear-gradient(150deg,#e7f1ff,#d1e2fa 47%,#ebf5ff);position:relative}.ice-inner{padding:29px 0 34px}.ice-inner>section+section{margin-top:27px}.poster-heading{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:16px}.poster-heading h2{font-weight:950;font-size:clamp(28px,3.4vw,47px);letter-spacing:-.06em;margin:0;color:#0a2046;line-height:1.1}.poster-heading p{margin:0;color:#2a456b;font-weight:700}.mascot-grid,.ip-dual,.role-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.mascot-card{border:1px solid #5ec8ff;border-radius:21px;overflow:hidden;background:#073979;box-shadow:0 7px 18px #1056a947}.mascot-card.sai{border-color:#ff9995;background:#861833;box-shadow:0 7px 18px #b42f454f}.mascot-card a{display:grid;align-items:center;min-height:clamp(200px,20vw,310px);position:relative;isolation:isolate;color:#fff}.mascot-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left 42%;z-index:-2}.mascot-card a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#03245809 24%,#061f52a8 51%,#062453 90%)}.mascot-card.sai a::after{background:linear-gradient(90deg,#700a2509 24%,#7e1031b8 51%,#751731 93%)}.mascot-copy{margin-left:47%;padding:12px 9px 12px 12px;text-shadow:0 2px 10px #0008}.mascot-copy h3{font-size:clamp(21px,3.3vw,46px);margin:0;line-height:1.1;font-style:italic}.mascot-copy i{font-size:.5em;color:#ffe59f;white-space:nowrap}.mascot-copy p{margin:5px 0}.mascot-copy strong{display:block;margin:9px 0 6px;font-size:clamp(16px,2vw,27px);font-style:italic}.mascot-copy small{color:#fff2c7;text-decoration:underline;text-underline-offset:3px}.mascot-tags{display:flex;gap:4px;flex-wrap:wrap}.mascot-tags span{background:#0079c450;border:1px solid #80d0ff90;border-radius:30px;padding:2px 7px;font-size:13px}.sai .mascot-tags span{background:#ff375957;border-color:#ffaeae90}.visual-grid,.app-rail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px}.visual-tile,.app-rail a{display:grid;position:relative;isolation:isolate;overflow:hidden;min-height:112px;border-radius:13px;border:1px solid #7298cf;color:#fff;background:radial-gradient(ellipse at 40% 18%,#2f5f9d,#0c2857 76%);text-align:center;align-content:end;box-shadow:0 5px 14px #12386827}.visual-tile img,.app-rail img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.visual-tile>span:last-child,.app-rail span{background:linear-gradient(transparent,#051530e8);margin-top:5px;padding:13px 4px 7px;font-weight:850}.visual-tile:hover,.app-rail a:hover{border-color:#f2ad4e;filter:brightness(1.12)}.color-sample{display:flex;justify-content:center;padding:0 4px}.color-sample i{display:block;width:clamp(12px,2.9vw,34px);aspect-ratio:1;border-radius:50%;background:linear-gradient(#4caaff,#0050e3);border:1px solid #ffffff77}.color-sample i:nth-child(2){background:linear-gradient(#ff5c65,#c70026)}.color-sample i:nth-child(3){background:linear-gradient(#fff075,#f3ae00)}.color-sample i:nth-child(4){background:linear-gradient(#fff,#bae0ff)}.type-sample{font-size:42px;line-height:.9;font-style:italic}.detail-body{padding:0 14px 15px;line-height:1.65}.type-exhibit strong{display:block;font-family:"Noto Serif CJK SC",serif;font-style:italic;font-size:clamp(24px,4vw,54px);color:#0c387c}.ip-visual,.role-poster{margin:0;overflow:hidden;border-radius:11px;background:#092448;color:#eaf3ff}.ip-visual figcaption,.role-poster>div{padding:5px 12px}.ip-visual img,.role-poster img{width:100%;display:block}.role-poster p{margin:0}.scroll-table{overflow:auto;border-radius:9px;border:1px solid #7294b8;margin:10px 0}.detail-body table{width:100%;border-collapse:collapse;font-size:15px}.detail-body th,.detail-body td{padding:8px 9px;text-align:left;vertical-align:top;border-bottom:1px solid #93afd280}.detail-body th{background:#12375e;color:#fff3ce;white-space:nowrap}.detail-body ul{padding-inline-start:22px}.ip-swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}.ip-swatches button{display:grid;min-width:0;color:#12294b;border-radius:9px;background:#f6faff;border:1px solid #9cb6da;padding:6px;text-align:left}.ip-swatches i{height:25px;background:var(--chip);border-radius:5px}.ip-swatches code{overflow-wrap:anywhere}.poster-campaign{min-height:290px;display:grid;align-items:center;padding:30px 0;background:linear-gradient(90deg,transparent 15%,#031a4235 40%,#071e4de8 75%,#7b123cde),url('/cfl-dual-koi-brand-site/art/home-hero.webp') 70% 58%/cover;border-block:1px solid #ecc483}.poster-campaign>div>div{margin-left:55%}.poster-campaign h2{color:#ffebba;text-shadow:0 3px #964d23,0 6px 15px #02122f}.poster-campaign p{font-size:20px;font-weight:800}.poster-apps{padding:25px 0 35px}.app-rail a{min-height:130px}.ip-home main [id]{scroll-margin-top:92px}
+@media(max-width:760px){.poster-width{width:calc(100% - 28px)}.poster-hero{min-height:630px;align-items:end;padding-bottom:67px;background-image:linear-gradient(0deg,#05183a 0%,#04182eea 34%,transparent 75%),url('/cfl-dual-koi-brand-site/art/home-hero.webp');background-size:cover,auto 71%;background-repeat:no-repeat;background-position:center,83% top}.poster-hero h1{font-size:clamp(37px,8vw,62px)}.poster-summary{margin-bottom:12px}.red-button,.glass-button{padding-inline:15px}.quicknav nav{grid-template-columns:repeat(2,1fr);padding:5px}.quicknav a{justify-content:flex-start;padding:9px 7px;gap:7px}.quicknav a:nth-child(2){border:0}.quicknav a>span{font-size:28px}.quicknav small{font-size:11px}.poster-story{padding-top:77px;background-position:61% center}.mascot-grid{grid-template-columns:1fr}.mascot-card a{min-height:216px}.visual-grid,.app-rail{grid-template-columns:repeat(3,minmax(0,1fr))}.visual-tile{min-height:93px}.app-rail a{min-height:96px}.detail-body table{min-width:465px}.ip-swatches{grid-template-columns:repeat(3,1fr)}.poster-campaign{min-height:225px;background-position:center}.poster-campaign>div>div{margin-left:38%}.poster-campaign h2{font-size:35px}}
+.poster-campaign{background-image:linear-gradient(90deg,transparent 15%,#031a4235 40%,#071e4de8 75%,#7b123cde),url('/cfl-dual-koi-brand-site/art/home-campaign.webp')}.poster-story{background-color:#07234c}.tile-0 img{object-fit:contain}.ice-surface{border-block:1px solid #cde5ff}.ip-home .top nav a[aria-current]:after{box-shadow:0 0 18px 2px #ffbc4d80}
+
+.brand-dialog {
+  --rim: #83bfff;
+  --accent: #ffe2a0;
+  position: fixed;
+  width: min(900px, calc(100vw - 48px));
+  max-width: none;
+  max-height: none;
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  background: #ebf4ff;
+  color: #132846;
+  border: 1px solid var(--rim);
+  border-radius: 22px;
+  box-shadow: 0 24px 90px #010716c9, 0 0 38px color-mix(in srgb,var(--rim),transparent 70%);
+}
+.brand-dialog.red { --rim: #ff8b9f; }
+.brand-dialog.palette-dialog { --rim: #efcc7c; }
+.brand-dialog::backdrop { background: #020a1cba; backdrop-filter: blur(6px); }
+html:has(.brand-dialog[open]) { overflow: hidden; }
+
+.brand-dialog-frame {
+  display: flex;
+  flex-direction: column;
+  max-height: min(84dvh, 890px);
+}
+
+.brand-dialog-header {
+  position: relative;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-end;
+  min-height: 157px;
+  padding: 24px 78px 23px 28px;
+  color: #fff9e7;
+  background: linear-gradient(90deg,#071a3af5,#0b2c58bc 55%,#0a2b5830),var(--dialog-art) center 43%/cover;
+  border-bottom: 2px solid var(--rim);
+}
+.brand-dialog.red .brand-dialog-header {
+  background-image: linear-gradient(90deg,#320d2cf5,#5a1439bc 55%,#5a143930),var(--dialog-art);
+}
+.brand-dialog-header p {
+  margin: 0 0 4px;
+  color: var(--accent);
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+.brand-dialog-header h2 {
+  margin: 0;
+  line-height: 1.1;
+  font-size: clamp(25px,4vw,48px);
+  font-weight: 950;
+  text-shadow: 0 2px 14px #020919;
+}
+.brand-dialog-header form { position: absolute; top: 16px; right: 16px; }
+.brand-close {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  margin: 0;
+  padding: 0;
+  border-radius: 13px;
+  color: #fff2d0;
+  border: 1px solid #e3bd76;
+  background: radial-gradient(ellipse at 50% 0%,#f3cd8370,transparent 78%),linear-gradient(155deg,#344563,#092142 76%);
+  box-shadow: inset 0 1px 0 #fff2cc82, inset 0 -2px 0 #06132c, 0 3px 10px #02091c9c;
+}
+.brand-close:hover { color: #fff; border-color: #fff0c7; filter: brightness(1.22); }
+.brand-close:active { box-shadow: inset 0 2px 5px #030d21b0; }
+.brand-dialog-content {
+  min-height: 0;
+  padding: 18px 28px 25px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: radial-gradient(ellipse at 100% 0,#c5dafa,transparent 68%),#edf5ff;
+}
+.brand-dialog-content > :first-child { margin-top: 0; }
+.brand-dialog-content > :last-child { margin-bottom: 0; }
+.brand-dialog-content .role-layout { margin-bottom: 15px; }
+.brand-dialog-content .ip-dual img { width: 100%; display: block; }
+.brand-dialog-content .scroll-table { max-width: 100%; }
+.brand-dialog-content :focus-visible { outline-color: #184582; }
+
+@media(max-width:600px) {
+  .brand-dialog { width: calc(100vw - 20px); border-radius: 16px; }
+  .brand-dialog-frame { max-height: 88dvh; }
+  .brand-dialog-header { min-height: 127px; padding: 16px 62px 16px 16px; }
+  .brand-dialog-header form { top: 9px; right: 9px; }
+  .brand-dialog-content { padding: 13px 14px 19px; }
+  .brand-dialog-content .role-layout { grid-template-columns: 1fr; }
+}
+
+/* The homepage poster uses the same content frame as all other pages. */
+.poster-width { width: var(--layout-width); }
+.poster-hero h1 { font-size: clamp(40px, 6.05vw, 104px); }
+
+@media (min-width: 761px) {
+  .poster-hero {
+    isolation: isolate;
+    min-height: clamp(485px, 43vw, 740px);
+    background: radial-gradient(ellipse at 70% 48%, #103768, #051831 68%, #040f23);
+  }
+  .poster-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: min(100%, 1914px);
+    margin-inline: auto;
+    background:
+      linear-gradient(90deg, #030e24c9 0%, #03133348 38%, transparent 65%),
+      linear-gradient(0deg, #0627519a, transparent 28%),
+      url('/cfl-dual-koi-brand-site/art/home-hero.webp') right 51% / cover;
+  }
+  .poster-hero h1 { max-width: min(49vw, 760px); }
+  .poster-summary { max-width: min(38vw, 412px); }
+}
+@media (min-width: 1630px) {
+  .poster-hero::before { mask-image: linear-gradient(90deg, transparent, #000 13%, #000 88%, transparent); }
+  .poster-story,.poster-campaign { position: relative; isolation: isolate; }
+  .poster-story {
+    --banner-image: linear-gradient(90deg,#062650f0,#07295674 50%,transparent 76%), url('/cfl-dual-koi-brand-site/art/home-story.webp') center 44% / cover;
+    background: radial-gradient(ellipse at 50% 30%,#123c73,#07234c 68%,#061b37);
+  }
+  .poster-campaign {
+    --banner-image: linear-gradient(90deg,transparent 15%,#031a4235 40%,#071e4de8 75%,#7b123cde), url('/cfl-dual-koi-brand-site/art/home-campaign.webp') center 58% / cover;
+    background: radial-gradient(ellipse at 62% 40%,#142f65,#101f45 65%,#081830);
+  }
+  .poster-story::before,.poster-campaign::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: min(100%, 1920px);
+    margin-inline: auto;
+    background: var(--banner-image);
+    mask-image: linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);
+  }
+}
+@media (min-width: 761px) and (max-width: 1023px) {
+  .poster-hero h1 { font-size: clamp(37px, 5.8vw, 62px); }
+  .quicknav a { gap: 8px; padding-inline: 6px; }
+  .quicknav a > span { font-size: 31px; }
+  .quicknav small { font-size: 12px; }
+}
+
+/* Portraits and copy occupy separate cells so facial features stay visible. */
+.mascot-card.lian { --team-surface: #081f43; --team-light: #a9deff; --team-rim: #478abc; }
+.mascot-card.sai { --team-surface: #401426; --team-light: #ffceba; --team-rim: #a75369; }
+.mascot-card > a {
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr);
+  align-items: stretch;
+  min-height: clamp(230px, 21vw, 290px);
+  background: var(--team-surface);
+}
+.mascot-card > a::after { content: none; }
+.mascot-portrait { position: relative; min-width: 0; overflow: hidden; }
+.mascot-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 83%, var(--team-surface));
+}
+.mascot-card .mascot-portrait img { z-index: auto; object-position: 52% 43%; }
+.mascot-card.sai .mascot-portrait img { object-position: 48% 41%; }
+.mascot-card .mascot-copy {
+  place-self: center;
+  display: grid;
+  justify-items: start;
+  gap: 7px;
+  min-width: 0;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  padding: 17px clamp(12px,1.35vw,19px);
+  text-shadow: none;
+}
+.mascot-card .mascot-copy h3 {
+  gap: 4px 10px;
+  font-size: clamp(1.33rem,.9rem + 1.28vw,2.06rem);
+  line-height: 1.25;
+}
+.mascot-card .mascot-copy h3 i { color: var(--team-light); font-size: .47em; }
+.mascot-card .mascot-copy p { margin: 0; color: #f4eefe; }
+.mascot-card .mascot-tags { gap: 5px; }
+.mascot-card .mascot-tags span { border-color: var(--team-rim); font-size: .75rem; }
+.mascot-card .mascot-copy strong {
+  margin: 1px 0 0;
+  font-size: clamp(.93rem,.8rem + .48vw,1.23rem);
+  font-style: normal;
+  color: #ffedc8;
+}
+
+/* The brand tiles share an image frame and a separate centered label. */
+.visual-tile {
+  display: grid;
+  grid-template-rows: minmax(0,1fr) auto;
+  min-height: 0;
+  align-content: stretch;
+}
+.visual-tile-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2.05;
+  overflow: hidden;
+}
+.visual-grid .visual-tile img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: auto;
+}
+.visual-grid .tile-4 img { object-position: 90% center; }
+.visual-grid .visual-tile-label {
+  display: grid;
+  place-items: center;
+  min-height: 37px;
+  margin: 0;
+  padding: 6px 4px;
+  border-top: 1px solid #8ebae343;
+  background: linear-gradient(180deg,#15396b,#0a234a);
+  font-weight: 700;
+  font-size: clamp(.85rem,.76rem + .32vw,1.03rem);
+  line-height: 1.3;
+  text-align: center;
+}
+.visual-tile-art .type-sample { color: #fff4d5; }
+
+.poster-campaign {
+  display: block;
+  min-height: auto;
+  padding: clamp(20px,3vw,43px) 0;
+  background: radial-gradient(ellipse at 82% 45%,#522345,#11264a 57%,#091a36);
+}
+.poster-campaign::before { display: none; }
+.poster-campaign .campaign-layout {
+  display: grid;
+  grid-template-columns: minmax(0,1.22fr) minmax(0,.78fr);
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid #c69e6c8f;
+  border-radius: 20px;
+  background: linear-gradient(120deg,#0d2348,#122440 58%,#431d3c);
+  box-shadow: 0 12px 35px #040c20a0, inset 0 1px 0 #f1c88045;
+}
+.poster-campaign .campaign-layout > div { margin-left: 0; min-width: 0; }
+.campaign-art { position: relative; min-height: clamp(200px,22vw,298px); }
+.campaign-art img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 100% center;
+}
+.campaign-art::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(90deg,transparent 83%,#122440);
+}
+.poster-campaign .campaign-copy {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 11px;
+  padding: clamp(18px,3vw,44px);
+}
+.poster-campaign .campaign-copy h2 {
+  margin: 0;
+  font-size: clamp(1.65rem,1.03rem + 1.7vw,3rem);
+  line-height: 1.23;
+  text-wrap: balance;
+  text-shadow: 0 2px 10px #08172d;
+}
+.poster-campaign .campaign-copy p { margin: 0 0 5px; color: #e0eaff; }
+
+@media(max-width:760px) {
+  .visual-tile-art { aspect-ratio: 1.6; }
+  .poster-campaign .campaign-layout { grid-template-columns: 1fr; }
+  .campaign-art { min-height: 0; aspect-ratio: 2.15; }
+  .campaign-art::after { background: linear-gradient(180deg,transparent 81%,#122440); }
+  .poster-campaign .campaign-copy { gap: 7px; }
+}
+@media(max-width:400px) {
+  .mascot-card > a { grid-template-columns: minmax(0,.94fr) minmax(0,1.06fr); }
+  .mascot-card .mascot-copy { padding-inline: 8px; }
+  .mascot-card .mascot-tags span { padding-inline: 5px; }
+}

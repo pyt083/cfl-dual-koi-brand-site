@@ -1,0 +1,5 @@
+Crimson Relay Black（CrimsonRelay-Black.otf）
+基于 Noto Sans CJK SC Black
+来源 https://github.com/notofonts/noto-cjk/tree/main/Sans
+适用 SIL Open Font License 1.1，完整许可见 OFL.txt。
+配套字体已改名。新增「小」「赛」的参考图近似轮廓；调整英文及数字的垂直比例，数字改用比例字宽。其他收录字符保留 SC 原轮廓。字符覆盖.csv 列出实际映射及来源。

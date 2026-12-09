@@ -1,0 +1,309 @@
+.camp-body { --masthead-height: clamp(52px,4.7vw,70px); background:#020e23; }
+.camp-top.top {
+  background: linear-gradient(100deg,#031838,#051026);
+  border-bottom-color:#4260944f;
+}
+.camp-top .top-inner { width:min(1470px,calc(100% - 6.5%)); }
+.camp-top .wordmark .camp-logo { width:clamp(34px,5.15vw,76px); height:auto; }
+.camp-top .wordmark span { font-size:clamp(9px,1.32vw,19px); }
+.camp-top .wordmark small { font-size:clamp(7px,.68vw,10px); margin-top:2px; }
+.camp-top #menu a { padding-block:0; }
+.camp-top #menu a[aria-current]::after { bottom:0; }
+.camp-top #menu a[aria-current] .cfl-nav-label {
+  color:#ffe4a6; -webkit-text-fill-color:currentColor;
+  text-shadow:0 0 10px #ffbf66a0;
+}
+.camp-body .camp-cta {
+  display:inline-flex; align-items:center; justify-content:center; gap:.35em;
+  width:fit-content; min-height:32px; padding:.42em 1.12em .5em;
+  border:1px solid #ffdf8f; border-radius:999px;
+  color:#08162b; background:linear-gradient(#fff0b3 5%,#ffd275 50%,#ef9f35);
+  box-shadow:inset 0 1px 6px #fff8dc,0 0 17px #ffb75174;
+  font-weight:700; line-height:1.15; text-shadow:none; text-align:center;
+  cursor:pointer;
+}
+.camp-body .camp-cta:hover { filter:brightness(1.11); }
+.camp-body .camp-top-cta { border-radius:10px; white-space:nowrap; font-size:clamp(11px,1.4vw,17px); }
+.camp-page {
+  container-type:inline-size;
+  width:min(100%,1550px); margin-inline:auto;
+  background:#031531; color:#f7f7ff;
+}
+.camp-page :is(h1,h2,h3,p,ol,ul) { margin:0; }
+.camp-page :is(ol,ul) { list-style:none; padding:0; }
+.camp-page img { display:block; max-width:100%; }
+.camp-page [id], .camp-resources { scroll-margin-top:calc(var(--masthead-height) + 12px); }
+.camp-body :is(a,button,summary):focus-visible { outline:2px solid #ffdf8c;outline-offset:3px; }
+.camp-opening {
+  display:grid; grid-template-columns:12.2% minmax(0,1fr);
+  border-bottom:1px solid #5892ff33;
+}
+.camp-index { min-width:0; background:linear-gradient(145deg,#071b3d,#03142e 65%); }
+.camp-index strong {
+  display:block; padding:2.8cqw 1.85cqw .9cqw;
+  color:#fff5de; font-size:clamp(16px,2cqw,31px); line-height:1.2;
+}
+.camp-index small {
+  display:block; margin-top:.3em; color:#f8d789; font-size:clamp(6px,.67cqw,10px);
+  white-space:nowrap;
+}
+.camp-index nav { display:grid; }
+.camp-index a {
+  display:flex; align-items:center; gap:.55cqw;
+  min-width:0; padding:.67cqw .4cqw .67cqw 1.8cqw;
+  color:#f3f6ff; font-size:clamp(10px,1.26cqw,20px); font-weight:700; white-space:nowrap;
+}
+.camp-index a img { width:1.65cqw; height:1.65cqw; object-fit:contain; flex-shrink:0; }
+.camp-index a:hover { background:#38598987; }
+.camp-index a[aria-current] {
+  border-radius:0 999px 999px 0;
+  margin-right:.45cqw;
+  color:#0b1729; background:linear-gradient(105deg,#fff2ba,#fbbd55);
+}
+.camp-index a[aria-current] img { filter:brightness(.27) saturate(1.4); }
+.camp-overview { min-width:0; }
+.camp-hero {
+  min-height:25.65cqw; position:relative; display:flex; align-items:center;
+  background:linear-gradient(90deg,#01102536,transparent 45%),url('/cfl-dual-koi-brand-site/art/campaign-poster/hero.webp') center / cover;
+}
+.camp-hero-copy {
+  margin-left:4.1cqw; width:37%;
+  display:grid; justify-items:center; gap:.2cqw; text-align:center;
+}
+.camp-hero-copy h1 { width:100%; }
+.camp-hero-copy h1 img { width:100%; height:14.1cqw; object-fit:contain; filter:brightness(1.15) drop-shadow(0 3px 5px #061327); }
+.camp-hero-copy > img { width:100%; height:4.35cqw; object-fit:contain; }
+.camp-hero-copy > p {
+  color:#fff4de; font-size:clamp(11px,1.43cqw,22px); font-weight:700;
+  text-shadow:0 2px 6px #031022;
+}
+.camp-benefits {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:1cqw;
+  padding:0 2cqw 0 1.4cqw; min-height:7.7cqw;
+  background:linear-gradient(125deg,#051e41,#031835 67%,#251431);
+}
+.camp-benefits ul { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); align-self:stretch; }
+.camp-benefits li {
+  display:grid; justify-items:center; align-content:center; text-align:center;
+  padding:.45cqw .15cqw;
+  line-height:1.26; border:1px solid #558ac749; border-radius:1.6cqw;
+  box-shadow:inset 0 -2px 10px #2165ac2e;
+  background:linear-gradient(#0e264f2b,#071b3a);
+}
+.camp-benefits li img { width:2.45cqw; height:2.45cqw; margin-bottom:.37cqw; object-fit:contain; }
+.camp-benefits b { font-size:clamp(10px,1.32cqw,21px); }
+.camp-benefits small { color:#e7e8f6; font-size:clamp(9px,1.05cqw,16px); }
+.camp-benefits .camp-cta { font-size:clamp(12px,1.64cqw,26px); }
+.camp-story {
+  position:relative; min-height:28.45cqw; display:flex; align-items:center;
+  background:linear-gradient(90deg,#01132eed,transparent 55%),url('/cfl-dual-koi-brand-site/art/campaign-poster/story.webp') center 56% / cover;
+}
+.camp-story-copy { position:relative; z-index:1; width:48%; padding:1.55cqw 0 1.45cqw 5cqw; }
+.camp-page h2 { font-size:clamp(16px,2.15cqw,34px); line-height:1.18; }
+.camp-story h3 {
+  color:#ffe09c; font-size:clamp(19px,2.83cqw,45px); line-height:1.22;
+  font-weight:700; margin:.55cqw 0 .8cqw;
+  text-shadow:0 2px #774416,0 0 9px #3c2e16;
+}
+.camp-story-copy > p {
+  margin-bottom:1.5cqw; padding-top:.7cqw; border-top:1px solid #819bd14d;
+  font-size:clamp(11px,1.48cqw,23px); line-height:1.5;
+}
+.camp-story-copy strong {
+  display:inline-block; max-width:100%;
+  padding:.3em .78em .38em; border-radius:999px;
+  color:#0c1930; background:linear-gradient(#ffe9a9,#f5a642);
+  box-shadow:0 0 12px #ffba557e; font-size:clamp(10px,1.34cqw,21px);
+}
+.camp-thought {
+  position:absolute; z-index:1; top:6%; width:14.5%; aspect-ratio:1.48;
+  display:grid; align-content:center; justify-items:center;
+  padding:0 .8cqw 1.15cqw;
+  text-align:center; color:white;
+  background:var(--bubble) center / contain no-repeat;
+  text-shadow:0 2px 5px #06132f; line-height:1.16;
+  pointer-events:none;
+}
+.camp-thought.blue { left:39%; --bubble:url('/cfl-dual-koi-brand-site/art/campaign-poster/bubble-blue.webp'); }
+.camp-thought.red { right:3.4%; --bubble:url('/cfl-dual-koi-brand-site/art/campaign-poster/bubble-red.webp'); }
+.camp-thought b { font-size:clamp(11px,2cqw,30px); }
+.camp-thought small { font-size:clamp(8px,1.1cqw,16px); font-weight:700; }
+.camp-roles,.camp-steps,.camp-matrix {
+  display:grid; align-items:center;
+  border-top:1px solid #6284ba67;
+  background:linear-gradient(115deg,#06234b,#03142f 60%,#401531);
+}
+.camp-section-label > p { color:#fff0d5; font-size:clamp(10px,1.3cqw,20px); margin-top:.38cqw; }
+.camp-roles {
+  grid-template-columns:18.6% repeat(2,minmax(0,1fr)); gap:2cqw;
+  padding:.75cqw 4.5cqw .7cqw 4cqw;
+}
+.camp-roles h2,.camp-devices h2 { color:#ffe09c; }
+.camp-role {
+  position:relative; min-height:13.25cqw;
+  display:grid; align-items:center;
+  padding:.55cqw .8cqw .55cqw 38%;
+  border-radius:1.45cqw; border:1px solid var(--edge);
+  background:radial-gradient(ellipse at 30% 60%,var(--light),transparent 70%),var(--base);
+  box-shadow:inset 0 0 15px var(--light); overflow:hidden;
+  text-align:center;
+}
+.camp-role:hover { border-color:#ffe0a0; }
+.camp-role.blue { --edge:#159eff; --light:#106fc1; --base:#031a40; }
+.camp-role.red { --edge:#f34658; --light:#b72627; --base:#49101e; }
+.camp-role > img {
+  position:absolute; left:0; bottom:-.2cqw;
+  width:44%; height:108%; object-fit:contain; object-position:center bottom;
+}
+.camp-role > div { z-index:1; }
+.camp-role h3 { font-size:clamp(12px,2.02cqw,31px); line-height:1.2; text-shadow:0 1px 3px #06132e; }
+.camp-role p { font-size:clamp(10px,1.37cqw,21px); line-height:1.3; margin:.65cqw 0 .68cqw; }
+.camp-role strong {
+  display:block; margin-inline:auto; width:min(95%,19cqw);
+  padding:.15em .35em .25em; border-radius:999px; color:#101828;
+  font-size:clamp(12px,1.7cqw,26px); line-height:1.13;
+  background:linear-gradient(#ffe8a6,#f5a53c);
+}
+.camp-steps,.camp-matrix { grid-template-columns:18% minmax(0,1fr); padding:.95cqw 3.9cqw; }
+.camp-steps ol { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); }
+.camp-steps li {
+  position:relative; display:grid; justify-items:center; align-content:start;
+  text-align:center; line-height:1.17;
+}
+.camp-steps li + li::before {
+  content:"→"; position:absolute; color:#ffd477; font-size:2.4cqw;
+  text-shadow:0 0 11px #ffae46; top:1.95cqw; left:-.55cqw;
+}
+.camp-steps li span {
+  display:grid; place-items:center; border:1.5px solid #ffd581; border-radius:50%;
+  width:6cqw; height:6cqw; background:radial-gradient(#17375c,#04162f);
+  box-shadow:0 0 12px #ffcf61ac,inset 0 0 7px #ffd58162;
+}
+.camp-steps li img { width:62%; height:62%; object-fit:contain; }
+.camp-steps b { color:#ffdc8c; font-size:clamp(11px,1.4cqw,22px); margin:.3cqw 0 .16cqw; }
+.camp-steps small { color:#f3f2fb; font-size:clamp(10px,1.17cqw,18px); }
+.camp-matrix { align-items:start; padding-top:1.3cqw; padding-bottom:1.05cqw; }
+.camp-matrix .camp-section-label { margin-top:.85cqw; }
+.camp-matrix-grid {
+  display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:2.15cqw;
+}
+.camp-matrix-grid button {
+  display:grid; place-items:center; min-width:0; padding:0 0 .57cqw;
+  color:#fff5dd; background:linear-gradient(120deg,#092241,#140d2c);
+  border:1px solid #b97b52a6; border-radius:1.3cqw; overflow:hidden;
+  font-family:inherit; text-align:center; line-height:1.14; cursor:pointer;
+}
+.camp-matrix-grid button:hover { border-color:#ffdc92; }
+.camp-matrix-grid img { width:100%; height:auto; aspect-ratio:16 / 10; object-fit:cover; margin-bottom:.51cqw; }
+.camp-matrix-grid b { font-size:clamp(10px,1.37cqw,21px); }
+.camp-matrix-grid small { font-size:clamp(9px,1.06cqw,16px); }
+.camp-finale {
+  display:grid; justify-items:center; align-content:start; min-height:19.4cqw;
+  padding:1.35cqw 3cqw 3.75cqw; gap:.7cqw;
+  background:url('/cfl-dual-koi-brand-site/art/campaign-poster/banner.webp') center 91% / cover;
+}
+.camp-finale h2 img { width:min(61cqw,850px); height:7cqw; object-fit:contain; filter:brightness(1.14) drop-shadow(0 2px 4px #071327); }
+.camp-finale ul {
+  display:flex; flex-wrap:wrap; justify-content:center; gap:.3em 1.2em;
+  padding:.42em .9em;
+  background:#151528a0; border-radius:999px;
+  color:#fff1ce; font-size:clamp(10px,1.45cqw,22px); font-weight:700;
+}
+.camp-finale li::before { content:"✓"; color:#ffd275; margin-right:.4em; }
+.camp-devices {
+  display:flex; justify-content:space-between; align-items:center;
+  min-height:25.25cqw; padding:2.1cqw 3.8cqw;
+  background:linear-gradient(90deg,#03162f83,transparent 31% 82%,#070d24aa),url('/cfl-dual-koi-brand-site/art/campaign-poster/devices.webp') center / cover;
+}
+.camp-devices ul { display:grid; gap:1.55cqw; }
+.camp-devices li { display:flex; align-items:center; gap:.75cqw; line-height:1.22; }
+.camp-devices li img { width:3.4cqw; height:3.4cqw; object-fit:contain; filter:drop-shadow(0 0 4px #ffbf4f); }
+.camp-devices b,.camp-devices small { display:block; }
+.camp-devices b { color:#ffe2a1; font-size:clamp(11px,1.38cqw,22px); }
+.camp-devices small { font-size:clamp(9px,1.05cqw,16px); }
+.camp-resources {
+  display:flex; flex-wrap:wrap; align-items:start; justify-content:center; gap:.6rem 1.5rem;
+  padding:14px 4%; border-top:1px solid #94734745; color:#f9d791; background:#06152c;
+}
+.camp-resources details { width:min(100%,20rem); }
+.camp-resources details[open] { width:min(100%,56rem); }
+.camp-resources summary { cursor:pointer; font-weight:700; }
+.camp-resources details p { padding:.5rem 0; color:#f2f6ff; }
+.camp-resources details table { max-width:100%; overflow-wrap:anywhere; }
+.camp-dialog {
+  padding:clamp(14px,3vw,26px);
+  width:min(640px,calc(100% - 28px)); max-height:86dvh;
+  border:1px solid #e5bb70; border-radius:18px; color:#fff5dc; background:#071a35;
+  box-shadow:0 16px 65px #010612ba,0 0 25px #a47a433d;
+}
+.camp-dialog::backdrop { background:#02081ddb; }
+.camp-dialog header { display:flex; align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px; }
+.camp-dialog header button { min-height:37px; border:1px solid #7fa8d1; border-radius:999px; padding:5px 14px; color:white; background:#102f59; cursor:pointer; }
+.camp-dialog img { display:block; width:100%; max-height:62vh; background:#061328; object-fit:contain; border-radius:10px; }
+.camp-preview img:not([src]) { display:none; }
+#blessing-form { display:grid; gap:12px; }
+#blessing-form fieldset { border:1px solid #56769a; border-radius:9px; }
+#blessing-form fieldset label { display:inline-block; margin:.25em .5em; }
+#blessing-form textarea { width:100%; padding:9px; color:white; background:#041429; border:1px solid #7289a5; border-radius:7px; font:inherit; }
+#blessing-status { margin:0; min-height:1.4em; color:#ffdf9d; white-space:pre-line; }
+
+@media(max-width:1023px) {
+  .camp-top.top .top-inner { width:calc(100% - 26px); }
+  .camp-top #menu a { padding:8px 0; }
+  .camp-top #menu a[aria-current]::after { bottom:3px; }
+}
+@media(max-width:700px) {
+  .camp-opening { display:block; }
+  .camp-index strong { display:none; }
+  .camp-index nav { display:flex; gap:4px; overflow:auto; padding:7px 8px; }
+  .camp-index a { flex:0 0 auto; gap:4px; padding:5px 8px; border-radius:999px; }
+  .camp-index a[aria-current] { border-radius:999px; }
+  .camp-index a img { width:14px; height:14px; }
+  .camp-hero {
+    min-height:clamp(248px,58cqw,374px);
+    align-items:end; padding-bottom:12px;
+    background:linear-gradient(0deg,#020e26 3%,#04142845 65%,transparent),url('/cfl-dual-koi-brand-site/art/campaign-poster/hero.webp') 82% top / auto 100%;
+  }
+  .camp-hero-copy { width:60%; margin-left:10px; }
+  .camp-hero-copy h1 img { height:clamp(86px,28cqw,142px); }
+  .camp-hero-copy > img { height:28px; }
+  .camp-benefits { grid-template-columns:1fr; justify-items:center; padding:5px 8px 10px; gap:7px; }
+  .camp-benefits ul { width:100%; }
+  .camp-benefits li { padding:4px 1px; border-radius:6px; }
+  .camp-benefits li img { width:19px; height:19px; margin-bottom:4px; }
+  .camp-benefits .camp-cta { min-height:36px; }
+  .camp-story {
+    min-height:385px; align-items:end;
+    background:linear-gradient(0deg,#03162f 20%,#03162fe8 39%,transparent 73%),url('/cfl-dual-koi-brand-site/art/campaign-poster/story.webp') 77% top / auto 76% no-repeat;
+  }
+  .camp-story-copy { width:100%; padding:15px; }
+  .camp-story h3 { margin:5px 0 6px; }
+  .camp-story-copy > p { margin:0 0 9px; padding-top:6px; }
+  .camp-thought { width:33%; top:4%; padding-bottom:12px; }
+  .camp-thought.blue { left:4%; }
+  .camp-thought.red { right:5%; }
+  .camp-thought b { font-size:15px; }
+  .camp-thought small { font-size:10px; }
+  .camp-roles { grid-template-columns:1fr; gap:8px; padding:12px 14px; }
+  .camp-role { min-height:115px; border-radius:11px; padding:8px 9px 8px 40%; }
+  .camp-role h3 { font-size:17px; }
+  .camp-role p { margin:4px 0; font-size:12px; }
+  .camp-role strong { width:85%; }
+  .camp-steps,.camp-matrix { grid-template-columns:1fr; gap:10px; padding:12px 14px; }
+  .camp-steps li span { width:39px; height:39px; }
+  .camp-steps li + li::before { font-size:16px; left:-6px; top:11px; }
+  .camp-steps b { margin:5px 0 2px; }
+  .camp-matrix-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:7px; }
+  .camp-matrix-grid button { border-radius:8px; padding-bottom:5px; }
+  .camp-matrix-grid img { margin-bottom:4px; }
+  .camp-finale { min-height:150px; padding:8px 25% 12px; align-content:center; background-position:center; }
+  .camp-finale h2 img { width:100%; height:auto; }
+  .camp-finale ul { border-radius:10px; font-size:9px; line-height:1.23; }
+  .camp-devices {
+    min-height:240px; align-items:start; gap:10px; padding:10px 14px;
+    background:linear-gradient(180deg,#03162fe8,transparent 50%,#061b38 85%),url('/cfl-dual-koi-brand-site/art/campaign-poster/devices.webp') center 61% / auto 84% no-repeat;
+  }
+  .camp-devices ul { gap:4px; }
+  .camp-devices li img { width:17px; height:17px; }
+  .camp-resources details { width:100%; }
+}
