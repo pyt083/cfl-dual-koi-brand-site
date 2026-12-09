@@ -3,10 +3,6 @@
   color: #fff3da;
   background: #020916;
 }
-.ref-poster, .ref-footer {
-  max-width: 1550px;
-  margin-inline: auto;
-}
 .ref-poster {
   container-type: inline-size;
   isolation: isolate;
@@ -54,8 +50,6 @@
   content: "";
   position: absolute;
   inset: 0;
-  width: min(100%,1550px);
-  margin-inline: auto;
   z-index: -1;
   opacity: .32;
   background: url('/art/home-poster/hero.webp') center top / 100% auto no-repeat;

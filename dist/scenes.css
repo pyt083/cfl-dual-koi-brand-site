@@ -19,8 +19,6 @@
   position: absolute;
   z-index: -1;
   inset: 0;
-  max-width: 1930px;
-  margin-inline: auto;
   background: linear-gradient(90deg,#031329df,#04162c6b 33%,transparent 64%),linear-gradient(0deg,#04152d,transparent 24%),url("/art/scenes/cover.webp") right 54%/cover;
 }
 .scenes-eyebrow {
@@ -165,9 +163,6 @@
 .scenes-closing::before { background:linear-gradient(90deg,#031022e0,#03152a54 62%,#040d1f18),url("/art/scenes/cover.webp") right 68%/cover; }
 .scenes-closing h2 { font-size:clamp(2rem,4.5vw,4.4rem); }
 .scenes-closing p { margin:14px 0 20px; color:#e4eeff; }
-@media(min-width:1650px) {
-  .scenes-hero::before,.scenes-closing::before { mask-image:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent); }
-}
 @media(max-width:850px) {
   .scene-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
