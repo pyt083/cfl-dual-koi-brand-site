@@ -1,29 +1,39 @@
-.vf-body { --masthead-height:clamp(52px,4.25vw,66px); background:#020b1c; }
-.vf-top.top { background:#051125f2; border-bottom-color:#436a9e66; }
-.vf-top .top-inner { width:min(1510px,calc(100% - 10%)); min-height:var(--masthead-height); }
-.vf-top .wordmark,.vf-footer .wordmark { gap:8px; }
-.vf-top .wordmark img,.vf-footer .wordmark img { width:clamp(38px,5.7vw,76px); height:auto; }
-.vf-top .wordmark span,.vf-footer .wordmark span { font-size:clamp(9px,1.13vw,16px); line-height:1.18; }
-.vf-top .wordmark small,.vf-footer .wordmark small { margin-top:2px; font-size:clamp(6px,.65vw,9px); }
-.vf-top.top nav { gap:clamp(10px,1.65vw,28px); }
-.vf-top.top nav a { padding:10px 0; font-style:italic; font-weight:700; font-size:clamp(12px,1.2vw,18px); }
-.vf-top.top nav a[aria-current]::after { bottom:2px; box-shadow:0 0 10px #f3b459b0; }
-.vf-top-tools { display:flex; align-items:center; gap:8px; }
-.vf-top-tools > button:not(.vf-button),.vf-mobile-menu summary {
-  display:grid; place-items:center; width:30px; height:34px; border:0; padding:7px;
-  background:transparent; color:#fff4dc; cursor:pointer; border-radius:7px;
+.vf-body { background:#020b1c; }
+/* The masthead picks up the stadium lighting without covering the poster composition. */
+.vf-top.ref-site-nav {
+  isolation: isolate;
+  background: linear-gradient(180deg,#071326d4,#07152d83);
+  border-bottom-color: #b0cdf329;
+  backdrop-filter: blur(8px);
 }
-.vf-top-tools img { width:100%; height:100%; object-fit:contain; }
-.vf-top-tools > button:not(.vf-button):hover,.vf-mobile-menu summary:hover { background:#20487599; }
-.vf-mobile-menu { position:relative; }
-.vf-mobile-menu summary { list-style:none; }
-.vf-mobile-menu summary::-webkit-details-marker { display:none; }
-.vf-mobile-menu > div {
-  display:grid; position:absolute; z-index:2; right:0; top:100%; min-width:132px; padding:6px;
-  border:1px solid #977a5377; border-radius:8px; background:#05142af6; box-shadow:0 7px 18px #000a;
+.ref-site-nav::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: min(100%,1550px);
+  margin-inline: auto;
+  z-index: -1;
+  opacity: .32;
+  background: url('/art/home-poster/hero.webp') center top / 100% auto no-repeat;
+  transform: scaleY(-1);
+  pointer-events: none;
 }
-.vf-mobile-menu a { padding:.35em .65em; border-radius:5px; white-space:nowrap; font-style:italic; }
-.vf-mobile-menu a:hover { background:#194372; }
+.ref-site-nav .wordmark { color: #f0f6ff; }
+.ref-site-nav .menu-toggle { border-radius: 999px; }
+@media(max-width:1023px) {
+  .vf-top.ref-site-nav nav {
+    background: #07152cee;
+    border-bottom: 1px solid #b0cdf33d;
+    box-shadow: 0 10px 20px #0008;
+  }
+}
+@media(max-width:680px) {
+  .ref-site-nav::before { display: none; }
+}
+.vf-footer .wordmark { gap:8px; }
+.vf-footer .wordmark img { width:clamp(38px,5.7vw,76px); height:auto; }
+.vf-footer .wordmark span { font-size:clamp(9px,1.13vw,16px); line-height:1.18; }
+.vf-footer .wordmark small { margin-top:2px; font-size:clamp(6px,.65vw,9px); }
 .vf-body :is(a,button,summary):focus-visible { outline:2px solid #ffe2a2; outline-offset:3px; }
 .vf-button {
   display:inline-flex; align-items:center; justify-content:center; gap:.45em;
@@ -188,10 +198,7 @@
 .vf-footer nav { display:flex; flex-wrap:wrap; align-items:center; gap:.45em 1em; }
 .vf-footer p { margin:0; }
 
-@media(max-width:1023px) { .vf-top #menu { display:none; } .vf-mobile-menu { display:block; } }
 @media(max-width:690px) {
-  .vf-top .top-inner { width:calc(100% - 17px); gap:5px; }
-  .vf-top-tools { gap:4px; }
   .vf-inner { width:93%; }
   .vf-frame {
     min-height:clamp(235px,62cqw,342px); padding-bottom:39px;
@@ -223,7 +230,6 @@
 
 /* Lettering and electric-blue accents follow the campaign poster. */
 .vf-feature .vf-frame { min-height:clamp(252px,30.5cqw,540px); padding-bottom:3.5cqw; }
-.vf-top-tools .vf-login { color:#fff0df; background:#05142a; border-color:#93a3afb8; box-shadow:none; }
 .vf-hero-copy { gap:.18em; }
 .vf-hero-copy h1 img { height:clamp(54px,11.2cqw,180px); width:min(64cqw,900px); }
 .vf-hero-copy > img { height:clamp(16px,3.2cqw,53px); width:auto; }
@@ -283,8 +289,6 @@
 .vf-closing-side.right { right:3%; rotate:-7deg; }
 
 @media(max-width:690px) {
-  .vf-top-tools > button.vf-account,.vf-top-tools > button.vf-login { display:none; }
-  .vf-top-tools { gap:3px; }
   .vf-feature .vf-frame {
     min-height:clamp(249px,65cqw,395px); padding-bottom:39px;
     background-image:linear-gradient(0deg,#06162d 4%,#06162de6 22%,#06162d00 62%),var(--vf-hero);
@@ -310,8 +314,6 @@
   .vf-layer .vf-tile img { width:20px; height:22px; }
   .vf-closing h2 img { width:80cqw; height:clamp(78px,20cqw,140px); }
 }
-.vf-top-tools > button.vf-button { display:inline-flex; width:auto; height:auto; padding:.27em 1.04em .35em; }
-@media(max-width:690px) { .vf-top-tools > button.vf-login { display:none; } }
 
 .val-dialog {
   width:min(540px,calc(100% - 25px)); max-height:85dvh; padding:22px;
@@ -332,13 +334,6 @@
 .val-dialog ul a:hover { background:#173c65; }
 
 /* Stadium poster composition */
-.vf-top.top {
-  background:linear-gradient(95deg,#020b1bf9 3%,#082648fa 56%,#020916f9);
-  box-shadow:0 2px 14px #42acff42;
-}
-.vf-top .top-inner { width:min(1640px,calc(100% - 6%)); }
-.vf-top.top nav a,.vf-mobile-menu a { font-style:normal; }
-.vf-top-tools :is(.vf-search-button,.vf-account,.vf-mobile-menu) img { filter:grayscale(1) brightness(1.44); }
 .vf-feature .vf-frame {
   position:relative; isolation:isolate;
   min-height:clamp(292px,31.9cqw,554px);

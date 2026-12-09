@@ -13,20 +13,6 @@ function markValueSection() {
 window.addEventListener('hashchange', markValueSection);
 markValueSection();
 
-const valueSearch = document.querySelector('.val-search');
-const valueQuery = document.getElementById('value-search');
-const valueResults = [...document.querySelectorAll('#value-search-results li')];
-document.querySelector('[data-search-value]').addEventListener('click', () => valueSearch.showModal());
-valueQuery.addEventListener('input', () => {
-  const query = valueQuery.value.trim();
-  for (const item of valueResults) item.hidden = !item.textContent.includes(query);
-  document.getElementById('value-search-status').textContent =
-    valueResults.every((item) => item.hidden) ? '没有找到匹配的栏目。' : '';
-});
-for (const item of valueResults) {
-  item.querySelector('a').addEventListener('click', () => valueSearch.close());
-}
-
 const templateDialog = document.querySelector('.val-template-dialog');
 const identityForm = document.getElementById('value-template-form');
 const identityStatus = document.getElementById('value-template-status');

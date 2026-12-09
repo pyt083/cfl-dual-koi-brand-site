@@ -7,14 +7,22 @@ for (const trigger of document.querySelectorAll('[data-vf-detail]')) {
   });
 }
 
-const festivalMobileMenu = document.querySelector('.vf-mobile-menu');
-festivalMobileMenu.addEventListener('click', (event) => {
-  if (event.target.closest('a')) festivalMobileMenu.open = false;
+const festivalHeader = document.querySelector('.vf-top');
+const festivalMenu = festivalHeader.querySelector('#menu');
+const festivalMenuToggle = festivalHeader.querySelector('.menu-toggle');
+
+function setFestivalMenu(open) {
+  festivalMenu.classList.toggle('open', open);
+  festivalMenuToggle.setAttribute('aria-expanded', String(open));
+}
+
+festivalMenuToggle.addEventListener('click', () => {
+  setFestivalMenu(!festivalMenu.classList.contains('open'));
 });
-festivalMobileMenu.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && festivalMobileMenu.open) {
-    festivalMobileMenu.open = false;
-    festivalMobileMenu.querySelector('summary').focus();
+festivalHeader.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && festivalMenu.classList.contains('open')) {
+    setFestivalMenu(false);
+    festivalMenuToggle.focus();
   }
 });
 
