@@ -13,7 +13,7 @@
 .vi-hero,.vi-devices{position:relative;isolation:isolate;background:#041831}
 .vi-hero{display:grid;align-items:center;min-height:clamp(330px,26.3vw,530px)}
 .vi-hero::before,.vi-devices::before{
-  content:"";position:absolute;inset:0;z-index:-1;width:min(100%,2050px);margin-inline:auto;
+  content:"";position:absolute;inset:0;z-index:-1;
 }
 .vi-hero::before{background:linear-gradient(90deg,#041731d9,#061a36a6 22%,transparent 53%),url('/cfl-dual-koi-brand-site/art/vi/reference-hero.webp') right center/cover}
 .vi-hero>.vi-frame{padding-block:26px;padding-left:clamp(0px,3vw,44px)}
@@ -28,7 +28,7 @@
 .vi-band{position:relative;isolation:isolate;border-top:1px solid #315783;padding:clamp(14px,1.55vw,26px) 0}
 .vi-band::before{
   position:absolute;content:"";inset:0;z-index:-1;pointer-events:none;
-  background:linear-gradient(0deg,transparent 0%,#071f41b5 28%,#051a38d9 88%),url('/cfl-dual-koi-brand-site/art/vi/section-ribbons.webp') center bottom/min(100%,2050px) auto no-repeat;
+  background:linear-gradient(0deg,transparent 0%,#071f41b5 28%,#051a38d9 88%),url('/cfl-dual-koi-brand-site/art/vi/section-ribbons.webp') center bottom/100% auto no-repeat;
 }
 .vi-band::after{content:"";position:absolute;inset:-1px 0 auto;height:1px;pointer-events:none;background:linear-gradient(90deg,#28a3eb92,transparent 33%,#ffe1a0af 52%,transparent 70%,#fa617c88)}
 .vi-page h2{margin:0 0 13px;color:#f8fbff;font-size:clamp(1.24rem,2.12vw,2rem);font-weight:700;line-height:1.2;letter-spacing:-.035em}
@@ -83,7 +83,6 @@
 .vi-devices ul{grid-template-columns:repeat(3,max-content);gap:9px;margin-top:13px}
 .vi-devices li{color:#ffe2a1;font-weight:700;font-size:.86rem}
 .vi-downloads .downloads{margin-bottom:0}
-@media(min-width:2051px){.vi-hero::before,.vi-devices::before{mask-image:linear-gradient(90deg,transparent,#000 13%,#000 88%,transparent)}}
 @media(max-width:950px){.vi-concept-grid{grid-template-columns:auto 1fr}.vi-concept ul{grid-column:1/-1}.vi-kv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vi-symbols .vi-frame{grid-template-columns:minmax(0,1fr)}.vi-split{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){
   .vi-hero{align-items:end;min-height:425px}.vi-hero::before{background:linear-gradient(0deg,#061933 4%,#061933aa 39%,transparent 69%),url('/cfl-dual-koi-brand-site/art/vi/reference-hero.webp') 85% top/auto 79% no-repeat}

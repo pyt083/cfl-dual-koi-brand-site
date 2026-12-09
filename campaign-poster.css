@@ -26,7 +26,6 @@
 .camp-body .camp-top-cta { border-radius:10px; white-space:nowrap; font-size:clamp(11px,1.4vw,17px); }
 .camp-page {
   container-type:inline-size;
-  width:min(100%,1550px); margin-inline:auto;
   background:#031531; color:#f7f7ff;
 }
 .camp-page :is(h1,h2,h3,p,ol,ul) { margin:0; }

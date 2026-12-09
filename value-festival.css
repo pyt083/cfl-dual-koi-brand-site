@@ -10,8 +10,6 @@
   content: "";
   position: absolute;
   inset: 0;
-  width: min(100%,1550px);
-  margin-inline: auto;
   z-index: -1;
   opacity: .32;
   background: url('/cfl-dual-koi-brand-site/art/home-poster/hero.webp') center top / 100% auto no-repeat;
@@ -45,7 +43,7 @@
 }
 .vf-button:hover { filter:brightness(1.13); }
 
-.vf-page { container-type:inline-size; width:min(100%,1740px); margin-inline:auto; color:#f7f0e2; background:#06142a; }
+.vf-page { container-type:inline-size; color:#f7f0e2; background:#06142a; }
 .vf-page :is(h1,h2,h3,p,ul) { margin:0; }
 .vf-page img { display:block; max-width:100%; }
 .vf-page [id],.vf-footer { scroll-margin-top:calc(var(--masthead-height) + 7px); }
@@ -191,7 +189,7 @@
 .vf-closing > a:hover { color:#fff5c5; text-decoration:underline; }
 
 .vf-footer {
-  width:min(100%,1740px); margin-inline:auto; padding:clamp(12px,1.8vw,27px) 4%;
+  padding:clamp(12px,1.8vw,27px) 4%;
   display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.7em 1.2em;
   background:#041226; border-top:1px solid #4781b852; color:#d8e3f2; font-size:clamp(10px,1.08vw,16px);
 }

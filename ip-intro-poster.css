@@ -20,7 +20,7 @@
   font-size:clamp(11px,1.2vw,18px); font-weight:700;
 }
 .ip-intro-body :is(a,summary,button):focus-visible { outline:2px solid #ffe9b2; outline-offset:3px; }
-.ip-board { width:min(100%,1510px); margin-inline:auto; container-type:inline-size; background:#04152d; color:#fff3dc; }
+.ip-board { container-type:inline-size; background:#04152d; color:#fff3dc; }
 .ip-board :is(h1,h2,h3,p,ul) { margin:0; }
 .ip-board img { display:block; max-width:100%; }
 .ip-board section[id] { scroll-margin-top:calc(var(--masthead-height) + 5px); }
@@ -29,6 +29,9 @@
   isolation:isolate; background:#041935;
 }
 .ip-hero-image { position:absolute; inset:0; z-index:-1; background-repeat:no-repeat; background-size:auto 132%; background-position:right 44%; }
+@media(min-width:1511px) {
+  .ip-hero-image { background-size:cover; }
+}
 .ip-hero-image[hidden] { display:none; }
 .ip-hero-image.first { background-image:url('/cfl-dual-koi-brand-site/art/ip-intro-poster/stadium.webp'); }
 .ip-hero-image.second { background-image:url('/cfl-dual-koi-brand-site/art/ip-intro-poster/alternate.webp'); }
